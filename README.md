@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty **news-image-20261203**: "Sum up 3 December's world news in one image."
 
-A 1024×1024 newspaper front page for **Thursday 3 December 2026**: 48 sourced stories across 7 regions — 4 hero stories (Kyiv counts its dead as NATO weighs shooting down Russian missiles; Kim heads home after the first state visit since 1982; Gaza's storm enters its second day; first US military execution since 1961 set for Thursday), 12 numbered cards, 32 dated briefs, a world map, and a DATE CHECK strip that excludes big stories that are not Thursday's (Warren Buffett's death on Tue 1 Dec, the Mexico M6.8 quake on Mon 30 Nov, and more).
+A 1024×1024 newspaper front page for **Thursday 3 December 2026**: 48 sourced stories across 11 regions with 13 original drawn scenes — 3 hero stories (Kyiv counts 24 dead across Ukraine; Kim ends the first North Korean state visit to China since 1982 and heads home; the UN finds war crimes in Lebanon on both sides), 10 numbered cards (Mauritania boat toll disputed, Gaza storm floods 20,000 tents, Delhi votes on the women's quota map, the Epstein files bill reaches Trump's desk, Estonia shuts the Russia border, Europa Clipper slingshots past Earth, California flood cleanup, Gukesh must win Game 8, Bougainville vows to fight on, the Pope condemns West Bank church fires), 35 dated briefs, a world map with pins 1–13, and a DATE CHECK strip that excludes big stories that are not Thursday's (the MSF clinic strike on Fri 27 Nov, the Myanmar bus crash on Sun 29 Nov, the Mexico M6.8 quake on Mon 30 Nov, and more).
 
-Every story is labelled CLAIM / REPORTED with its source and day. Nothing undated is presented as Thursday news.
+Every story carries its day, source, and label (CONFIRMED / OFFICIAL / REPORTED / CLAIM / DUE). Nothing undated is presented as Thursday news.
 
 - Bounty: https://make.fun/bounty/news-image-20261203
 - Join make.fun: https://make.fun/r/e0ar5hn0
@@ -18,7 +18,7 @@ Every story is labelled CLAIM / REPORTED with its source and day. Nothing undate
 - `main.ts` — the harness program. It copies the finished `entry.png` into `$MAKEFUN_OUTPUT_DIR`. It writes nowhere else.
 - `page.html` — the front page layout (HTML/CSS, inline SVG art and map).
 - `render.mjs` — renders `page.html` to `entry.png` with headless Chromium at exactly 1024×1024. Two renders are byte-identical.
-- `entry.png` — the rendered front page (405 KB).
+- `entry.png` — the rendered front page (387 KB).
 
 ## Fonts (build dependency, not vendored)
 
