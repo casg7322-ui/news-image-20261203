@@ -11,184 +11,194 @@
   @font-face { font-family: "ISans"; src: url("fonts/InstrumentSans-Regular.ttf"); }
   @font-face { font-family: "ISans"; src: url("fonts/InstrumentSans-Bold.ttf"); font-weight: 700; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { width: 1024px; height: 1024px; overflow: hidden; background: #f5f0e1; }
-  body { font-family: "ISans", sans-serif; color: #191713; padding: 5px 10px 3px; }
-  .topbar { display: flex; justify-content: space-between; font-size: 9px; font-weight: 700; letter-spacing: 2.2px; color: #a02c22; border-bottom: 2.5px solid #191713; padding-bottom: 3px; }
-  .topbar .r { color: #191713; }
-  .mast { text-align: center; padding: 3px 0 2px; }
-  .mast h1 { font-family: "Gloock", serif; font-size: 38px; line-height: 1.0; letter-spacing: .4px; }
-  .mast .sub { font-family: "Lora", serif; font-style: italic; font-size: 12.8px; margin-top: 2px; color: #33302a; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; background: #f6f1e2; }
+  body { font-family: "ISans", sans-serif; color: #1a1712; padding: 6px 10px 4px; }
+  .topbar { display: flex; justify-content: space-between; font-size: 9px; font-weight: 700; letter-spacing: 2.2px; color: #a02c22; border-bottom: 2.5px solid #1a1712; padding-bottom: 3px; }
+  .topbar .r { color: #1a1712; }
+  .mast { text-align: center; padding: 4px 0 2px; }
+  .mast h1 { font-family: "Gloock", serif; font-size: 33px; line-height: 1.0; letter-spacing: .4px; }
+  .mast .sub { font-family: "Lora", serif; font-style: italic; font-size: 13px; margin-top: 2px; color: #33302a; }
   .stats { display: flex; gap: 5px; margin-top: 5px; }
-  .stat { flex: 1; background: #1d2f4e; color: #f5f0e1; padding: 3px 5px 4px; text-align: center; border-radius: 3px; }
-  .stat .n { font-family: "Gloock", serif; font-size: 18px; line-height: 1.05; }
-  .stat .n .plus { font-family: "ISans", sans-serif; font-weight: 700; font-size: 15px; }
-  .stat .l { font-size: 7.8px; line-height: 1.25; letter-spacing: .3px; }
-  .timeline { display: flex; justify-content: space-between; font-size: 8.6px; padding: 2px 2px; border-top: 1px solid #191713; border-bottom: 1px solid #191713; margin-top: 4px; }
+  .stat { flex: 1; background: #fdfaf1; border: 1px solid #1a1712; border-top: 3px solid #a02c22; padding: 3px 4px 4px; text-align: center; border-radius: 3px; }
+  .stat .n { font-family: "Gloock", serif; font-size: 17px; line-height: 1.05; color: #a02c22; }
+  .stat .l { font-size: 7.9px; line-height: 1.25; letter-spacing: .2px; color: #33302a; }
+  .timeline { display: flex; justify-content: space-between; font-size: 8.7px; padding: 3px 2px; border-top: 1px solid #1a1712; border-bottom: 1px solid #1a1712; margin-top: 4px; background: #efe7d2; }
   .timeline b { color: #a02c22; }
   .heroes { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 5px; }
-  .hero { border: 1.5px solid #191713; background: #fdfaf1; border-radius: 4px; overflow: hidden; }
-  .hero svg { display: block; width: 100%; height: 68px; }
+  .hero { border: 1.5px solid #1a1712; background: #fdfaf1; border-radius: 4px; overflow: hidden; }
+  .hero svg { display: block; width: 100%; height: 76px; }
   .hero .hb { padding: 3px 8px 5px; }
-  .kicker { font-size: 8.6px; font-weight: 700; letter-spacing: 1.2px; color: #a02c22; }
-  .hero h2 { font-family: "Lora", serif; font-weight: 700; font-size: 20.5px; line-height: 1.12; margin-top: 2px; }
-  .hero p { font-size: 9.8px; line-height: 1.28; margin-top: 3px; color: #2b2822; }
+  .kicker { font-size: 8.6px; font-weight: 700; letter-spacing: 1.1px; color: #a02c22; }
+  .hero h2 { font-family: "Lora", serif; font-weight: 700; font-size: 17.5px; line-height: 1.1; margin-top: 2px; }
+  .hero p { font-size: 9.2px; line-height: 1.22; margin-top: 3px; color: #2b2822; }
+  .why { font-size: 8.9px; line-height: 1.22; margin-top: 3px; color: #1a1712; }
+  .why b { color: #a02c22; letter-spacing: .5px; }
   .srow { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
   .src { font-size: 8.2px; color: #5a554b; font-weight: 700; letter-spacing: .4px; }
   .badge { font-size: 7.8px; font-weight: 700; letter-spacing: .8px; color: #fff; padding: 2px 7px; border-radius: 8px; }
   .b-conf { background: #1e7a3c; } .b-off { background: #2456a6; } .b-rep { background: #8a5a12; } .b-due { background: #6b3fa0; } .b-claim { background: #a02c22; }
   .cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-top: 5px; }
-  .card { border: 1px solid #191713; background: #fdfaf1; border-radius: 4px; overflow: hidden; }
+  .card { border: 1px solid #1a1712; background: #fdfaf1; border-radius: 4px; overflow: hidden; }
   .card svg { display: block; width: 100%; height: 40px; }
   .card .cb { padding: 2px 6px 4px; }
-  .card .kicker { font-size: 7.6px; letter-spacing: .8px; }
-  .card h3 { font-family: "Lora", serif; font-weight: 700; font-size: 13px; line-height: 1.14; margin-top: 1px; }
-  .card p { font-size: 9.5px; line-height: 1.24; margin-top: 2px; color: #2b2822; }
+  .card .kicker { font-size: 7.6px; letter-spacing: .7px; }
+  .card h3 { font-family: "Lora", serif; font-weight: 700; font-size: 11.8px; line-height: 1.1; margin-top: 1px; }
+  .card p { font-size: 8.9px; line-height: 1.18; margin-top: 2px; color: #2b2822; }
   .card .src { font-size: 7.6px; }
   .card .badge { font-size: 7px; padding: 1.5px 6px; }
   .lower { display: flex; gap: 7px; margin-top: 5px; }
-  .mapbox { width: 342px; border: 1px solid #191713; background: #e8eef3; border-radius: 4px; padding: 4px 6px 3px; }
+  .mapbox { width: 348px; border: 1px solid #1a1712; background: #e9f0f4; border-radius: 4px; padding: 4px 6px 3px; }
   .mapbox .mt { font-size: 8.6px; font-weight: 700; letter-spacing: 1.4px; color: #1d2f4e; }
-  .mapbox .mc { font-size: 7.8px; line-height: 1.3; color: #33302a; margin-top: 1px; }
+  .mapbox .mc { font-size: 7.9px; line-height: 1.3; color: #33302a; margin-top: 1px; }
   .briefs { flex: 1; }
-  .briefs .bt { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; color: #a02c22; border-bottom: 1.5px solid #191713; padding-bottom: 2px; }
-  .bcols { display: flex; gap: 9px; margin-top: 2px; }
+  .briefs .bt { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; color: #a02c22; border-bottom: 1.5px solid #1a1712; padding-bottom: 2px; }
+  .bcols { display: flex; gap: 10px; margin-top: 2px; }
   .bcol { flex: 1; }
-  .brief { font-size: 8.5px; line-height: 1.16; padding: 1.1px 0; border-bottom: 1px dotted #b9b0a0; white-space: nowrap; overflow: hidden; }
+  .brief { font-size: 8.25px; line-height: 1.16; padding: 0.9px 0; border-bottom: 1px dotted #b9b0a0; }
   .brief .bn { font-weight: 700; color: #a02c22; }
   .brief b { color: #1d2f4e; }
-  .datecheck { margin-top: 5px; background: #191713; color: #f5f0e1; padding: 3px 9px 4px; border-radius: 3px; }
+  .datecheck { margin-top: 4px; background: #1a1712; color: #f6f1e2; padding: 3px 9px 4px; border-radius: 3px; }
   .datecheck .dt { font-size: 9.4px; font-weight: 700; letter-spacing: 1.8px; color: #e8b34b; }
   .datecheck p { font-size: 8.6px; line-height: 1.3; margin-top: 1px; }
   .footer { display: flex; justify-content: space-between; font-size: 8.2px; padding-top: 3px; color: #33302a; }
   .footer .fl { font-family: "Lora", serif; font-style: italic; }
-  .footer .fr { font-weight: 700; letter-spacing: .6px; }
+  .footer .fr { font-weight: 700; letter-spacing: .6px; white-space: nowrap; }
 </style>
 </head>
 <body>
-<div class="topbar"><span>THE WORLD IN ONE DAY</span><span class="r">48 STORIES &middot; 11 REGIONS &middot; 13 DRAWN SCENES &middot; THU 3 DEC 2026</span></div>
+<div class="topbar"><span>THE WORLD IN ONE DAY</span><span class="r">48 STORIES &middot; 10 REGIONS &middot; 13 DRAWN SCENES &middot; THU 3 DEC 2026</span></div>
 <div class="mast">
   <h1>Thursday 3 December 2026</h1>
-  <div class="sub">Kyiv counts 24 dead &middot; Kim heads home from Beijing &middot; UN charges war crimes in Lebanon</div>
+  <div class="sub">Kyiv counts 25 dead as strikes hit the German embassy &middot; 224 die in a boat off Mauritania &middot; Kim ends his Beijing visit</div>
 </div>
 <div class="stats">
-  <div class="stat"><div class="n">24</div><div class="l">killed across Ukraine, Thu count</div></div>
-  <div class="stat"><div class="n">100<span class="plus">+</span></div><div class="l">feared dead off Mauritania (IOM)</div></div>
-  <div class="stat"><div class="n">20,000</div><div class="l">Gaza tents flooded</div></div>
-  <div class="stat"><div class="n">3,798</div><div class="l">Lebanon toll in UN report</div></div>
-  <div class="stat"><div class="n">20:14 UTC</div><div class="l">Clipper closest approach Thu</div></div>
-  <div class="stat"><div class="n">4.5&ndash;2.5</div><div class="l">Sindarov leads Gukesh</div></div>
+  <div class="stat"><div class="n">224</div><div class="l">dead in the boat off Mauritania, officials say</div></div>
+  <div class="stat"><div class="n">25</div><div class="l">killed across Ukraine, BBC count Thu</div></div>
+  <div class="stat"><div class="n">$95&ndash;96</div><div class="l">Brent crude Thu on Hormuz fears</div></div>
+  <div class="stat"><div class="n">363&ndash;166</div><div class="l">Delhi Lok Sabha vote Tue; Senate votes Thu</div></div>
+  <div class="stat"><div class="n">20,000</div><div class="l">Gaza tents flooded in winter storm</div></div>
+  <div class="stat"><div class="n">3,200 km</div><div class="l">Clipper flyby distance Thu night</div></div>
 </div>
-<div class="timeline"><span><b>THU</b> Kharkiv mourns</span><span><b>11:00</b> Delhi votes</span><span><b>13:00 CT</b> Fort Hood set</span><span><b>14:00 UTC</b> Game 8, Geneva</span><span><b>20:00 GMT</b> Spurs v Fulham</span><span><b>20:14 UTC</b> Clipper flyby</span></div>
+<div class="timeline"><span><b>OVERNIGHT</b> Kyiv counts toll</span><span><b>MORNING</b> Kim heads home</span><span><b>MIDDAY</b> Delhi votes 11:00</span><span><b>AFTERNOON</b> Game 8, Geneva</span><span><b>EVENING</b> Spurs v Fulham</span><span><b>TONIGHT</b> Clipper 20:14 UTC</span></div>
 <div class="heroes">
   <div class="hero">
-    <svg viewBox="0 0 320 90" preserveAspectRatio="none" aria-label="Kyiv night skyline under drone attack">
-      <rect width="320" height="90" fill="#1b2438"/>
-      <circle cx="282" cy="16" r="8" fill="#e8dfc8"/>
-      <rect x="8" y="52" width="30" height="38" fill="#2e3a56"/><rect x="44" y="40" width="24" height="50" fill="#35466a"/>
-      <rect x="74" y="58" width="20" height="32" fill="#2e3a56"/><rect x="100" y="46" width="26" height="44" fill="#3d5180"/>
-      <path d="M140 90 L140 62 Q160 40 180 62 L180 90 Z" fill="#4a5f8f"/>
-      <path d="M152 58 Q160 48 168 58" stroke="#e8b34b" stroke-width="3" fill="none"/>
-      <rect x="186" y="50" width="22" height="40" fill="#2e3a56"/><rect x="214" y="36" width="28" height="54" fill="#35466a"/>
-      <rect x="248" y="56" width="24" height="34" fill="#2e3a56"/><rect x="278" y="44" width="26" height="46" fill="#3d5180"/>
-      <g fill="#f2c14e"><rect x="50" y="48" width="5" height="5"/><rect x="106" y="54" width="5" height="5"/><rect x="220" y="44" width="5" height="5"/><rect x="284" y="52" width="5" height="5"/></g>
-      <path d="M60 14 L110 34" stroke="#e07856" stroke-width="2.5"/><path d="M110 34 L124 40" stroke="#e8b34b" stroke-width="3"/>
-      <circle cx="128" cy="42" r="7" fill="#e8b34b"/><circle cx="128" cy="42" r="3.5" fill="#fff3d6"/>
-      <path d="M20 26 l14 5 M34 26 l-14 5" stroke="#9fb4d8" stroke-width="2.5"/>
-      <rect x="0" y="86" width="320" height="4" fill="#0f1626"/>
+    <svg viewBox="0 0 320 110" preserveAspectRatio="none" aria-label="Daylight scene of damaged German embassy in Kyiv">
+      <rect width="320" height="110" fill="#bcd6e8"/>
+      <circle cx="42" cy="22" r="14" fill="#f2c14e"/>
+      <g stroke="#f2c14e" stroke-width="3"><path d="M42 2 v6 M42 36 v6 M22 22 h6 M56 22 h6 M28 8 l4 4 M56 8 l-4 4"/></g>
+      <ellipse cx="120" cy="18" rx="34" ry="9" fill="#eef4f8"/><ellipse cx="250" cy="14" rx="40" ry="10" fill="#eef4f8"/>
+      <rect x="96" y="44" width="128" height="52" fill="#e8d9b0"/>
+      <path d="M88 44 L160 28 L232 44 Z" fill="#8a5a2b"/>
+      <rect x="156" y="14" width="4" height="16" fill="#3d4a5f"/>
+      <rect x="160" y="14" width="26" height="6" fill="#1a1712"/><rect x="160" y="20" width="26" height="6" fill="#d84b35"/><rect x="160" y="26" width="26" height="5" fill="#f2c14e"/>
+      <g fill="#3d4a5f"><rect x="108" y="54" width="14" height="18"/><rect x="130" y="54" width="14" height="18"/><rect x="176" y="54" width="14" height="18"/><rect x="198" y="54" width="14" height="18"/></g>
+      <path d="M130 54 l14 18 M144 54 l-14 18" stroke="#f6f1e2" stroke-width="2.5"/>
+      <rect x="152" y="74" width="16" height="22" fill="#5b3a1e"/>
+      <path d="M96 96 L224 96 L232 110 L88 110 Z" fill="#7d8f86"/>
+      <path d="M206 44 Q214 30 208 20 Q222 28 218 42 Q230 34 228 46" fill="#8a8f96" opacity=".85"/>
+      <path d="M60 66 l18 8 M78 66 l-18 8" stroke="#1a1712" stroke-width="3"/>
+      <circle cx="86" cy="78" r="8" fill="#e8b34b"/><circle cx="86" cy="78" r="4" fill="#fff3d6"/>
+      <path d="M268 60 q6-10 12 0 q-6 4-12 0" fill="#3d4a5f"/>
+      <rect x="238" y="62" width="30" height="34" fill="#c9b98a"/><rect x="52" y="68" width="26" height="28" fill="#c9b98a"/>
+      <g fill="#fff"><rect x="246" y="70" width="6" height="6"/><rect x="258" y="70" width="6" height="6"/><rect x="59" y="75" width="6" height="6"/></g>
     </svg>
     <div class="hb">
       <div class="kicker">1 &middot; EUROPE &middot; KYIV &mdash; THU COUNT</div>
-      <h2>Kyiv counts its dead: 24 killed across Ukraine</h2>
-      <p>Interior minister puts the toll at 24 (BBC cites 25): 10 in Kyiv, 6 at a Kharkiv bus station, 4 in Zaporizhzhia. Wednesday&rsquo;s drones damaged the German embassy and the national opera; Kharkiv mourns Thursday.</p>
-      <div class="srow"><span class="src">Reuters / BBC</span><span class="badge b-conf">CONFIRMED</span></div>
+      <h2>Daylight strikes hit the German embassy; 25 die across Ukraine</h2>
+      <p>BBC counts 25 dead; Ukraine&rsquo;s interior minister confirms 24, including 10 in Kyiv and 6 at a Kharkiv bus station. Wednesday&rsquo;s drones damaged the embassy and the national opera; Kharkiv mourns Thursday.</p>
+      <div class="why"><b>WHY IT MATTERS</b> A daylight hit on a NATO embassy widens the war&rsquo;s diplomatic blast radius.</div>
+      <div class="srow"><span class="src">BBC / Reuters</span><span class="badge b-conf">CONFIRMED</span></div>
     </div>
   </div>
   <div class="hero">
-    <svg viewBox="0 0 320 90" preserveAspectRatio="none" aria-label="Armoured train leaving Beijing palace">
-      <rect width="320" height="90" fill="#7a1f1a"/>
-      <rect x="0" y="0" width="320" height="34" fill="#93302a"/>
-      <rect x="30" y="10" width="260" height="8" fill="#c9a24b"/>
-      <g fill="#e8dfc8"><rect x="48" y="18" width="12" height="34"/><rect x="86" y="18" width="12" height="34"/><rect x="124" y="18" width="12" height="34"/><rect x="162" y="18" width="12" height="34"/><rect x="200" y="18" width="12" height="34"/><rect x="238" y="18" width="12" height="34"/></g>
-      <rect x="30" y="52" width="260" height="6" fill="#c9a24b"/>
-      <rect x="70" y="62" width="150" height="16" rx="4" fill="#2f6b3a"/>
-      <rect x="78" y="66" width="16" height="7" fill="#e8dfc8"/><rect x="102" y="66" width="16" height="7" fill="#e8dfc8"/><rect x="126" y="66" width="16" height="7" fill="#e8dfc8"/><rect x="150" y="66" width="16" height="7" fill="#e8dfc8"/><rect x="174" y="66" width="16" height="7" fill="#e8dfc8"/>
-      <circle cx="92" cy="82" r="5" fill="#191713"/><circle cx="120" cy="82" r="5" fill="#191713"/><circle cx="176" cy="82" r="5" fill="#191713"/><circle cx="204" cy="82" r="5" fill="#191713"/>
-      <path d="M220 70 L292 70" stroke="#e8dfc8" stroke-width="3"/><path d="M282 64 L294 70 L282 76" fill="#e8dfc8"/>
-      <circle cx="160" cy="44" r="5" fill="#c9a24b"/>
+    <svg viewBox="0 0 320 110" preserveAspectRatio="none" aria-label="Capsized boat and rescue ship off Mauritania">
+      <rect width="320" height="110" fill="#a8d4e6"/>
+      <circle cx="288" cy="20" r="13" fill="#f2c14e"/>
+      <path d="M0 62 Q40 52 80 62 T160 62 T240 62 T320 62 L320 110 L0 110 Z" fill="#2f6f9f"/>
+      <path d="M0 76 Q40 68 80 76 T160 76 T240 76 T320 76 L320 110 L0 110 Z" fill="#245a82"/>
+      <path d="M0 90 Q40 84 80 90 T160 90 T240 90 T320 90 L320 110 L0 110 Z" fill="#1d4a6e"/>
+      <g transform="rotate(14 110 62)"><path d="M52 58 L168 58 L152 76 L68 76 Z" fill="#6b4a2b"/><rect x="102" y="38" width="6" height="20" fill="#4a3421"/><path d="M108 38 L136 54 L108 54 Z" fill="#f6f1e2"/><circle cx="84" cy="64" r="5" fill="#f2c14e"/><circle cx="126" cy="64" r="5" fill="#d84b35"/></g>
+      <path d="M196 52 L286 52 L274 66 L208 66 Z" fill="#d84b35"/><rect x="228" y="36" width="34" height="16" fill="#f6f1e2"/><rect x="234" y="40" width="8" height="8" fill="#2456a6"/><rect x="246" y="40" width="8" height="8" fill="#2456a6"/>
+      <path d="M196 60 L168 66" stroke="#f6f1e2" stroke-width="3"/>
+      <circle cx="36" cy="82" r="10" fill="#fff"/><circle cx="36" cy="82" r="5.5" fill="#245a82"/><path d="M29 75 l4 4 M43 75 l-4 4 M29 89 l4-4 M43 89 l-4-4" stroke="#d84b35" stroke-width="3.5"/>
+      <circle cx="182" cy="88" r="9" fill="#fff"/><circle cx="182" cy="88" r="5" fill="#245a82"/><path d="M176 82 l4 4 M188 82 l-4 4 M176 94 l4-4 M188 94 l-4-4" stroke="#d84b35" stroke-width="3"/>
+      <path d="M58 96 q6-8 12 0 M252 96 q6-8 12 0" stroke="#f6f1e2" stroke-width="3" fill="none"/>
+      <path d="M20 30 q8-6 16 0 M44 24 q8-6 16 0" stroke="#3d4a5f" stroke-width="2.5" fill="none"/>
     </svg>
     <div class="hb">
-      <div class="kicker">2 &middot; EAST ASIA &middot; TIANJIN &mdash; THU</div>
-      <h2>Kim ends first China state visit, heads home</h2>
-      <p>KCNA confirmed Thursday that Kim toured Tianjin on Wednesday, then left by armoured train, expected via Dandong Thursday. It is the first state visit by a North Korean leader since Kim Il Sung in 1982.</p>
+      <div class="kicker">2 &middot; AFRICA &middot; OFF MAURITANIA &mdash; THU CHECKS</div>
+      <h2>Boat from Senegal capsizes off Mauritania: 224 dead, officials say</h2>
+      <p>A Bargny official via BBC counts 395 aboard, 171 survived, 224 dead. IOM on Wednesday feared 100+ dead and said verification continues Thursday; there is no manifest. The boat left Senegal for the Canaries.</p>
+      <div class="why"><b>WHY IT MATTERS</b> The Atlantic route&rsquo;s deadliest toll this year is still being counted.</div>
+      <div class="srow"><span class="src">BBC / IOM</span><span class="badge b-rep">REPORTED</span></div>
+    </div>
+  </div>
+  <div class="hero">
+    <svg viewBox="0 0 320 110" preserveAspectRatio="none" aria-label="Palace roof and armoured train in Beijing">
+      <rect width="320" height="110" fill="#f2e3c8"/>
+      <rect x="0" y="0" width="320" height="40" fill="#93302a"/>
+      <path d="M24 34 Q160 8 296 34 L286 42 L34 42 Z" fill="#c9a24b"/>
+      <g fill="#e8dfc8"><rect x="52" y="42" width="13" height="30"/><rect x="90" y="42" width="13" height="30"/><rect x="128" y="42" width="13" height="30"/><rect x="166" y="42" width="13" height="30"/><rect x="204" y="42" width="13" height="30"/><rect x="242" y="42" width="13" height="30"/></g>
+      <rect x="34" y="72" width="252" height="6" fill="#c9a24b"/>
+      <rect x="30" y="78" width="260" height="6" fill="#7a1f1a"/>
+      <rect x="62" y="88" width="168" height="15" rx="4" fill="#2f6b3a"/>
+      <g fill="#e8dfc8"><rect x="70" y="92" width="16" height="7"/><rect x="94" y="92" width="16" height="7"/><rect x="118" y="92" width="16" height="7"/><rect x="142" y="92" width="16" height="7"/><rect x="166" y="92" width="16" height="7"/><rect x="190" y="92" width="16" height="7"/></g>
+      <circle cx="84" cy="106" r="4.5" fill="#1a1712"/><circle cx="112" cy="106" r="4.5" fill="#1a1712"/><circle cx="180" cy="106" r="4.5" fill="#1a1712"/><circle cx="208" cy="106" r="4.5" fill="#1a1712"/>
+      <path d="M230 95 L296 95" stroke="#1a1712" stroke-width="3"/><path d="M286 89 L298 95 L286 101" fill="#1a1712"/>
+      <rect x="262" y="52" width="30" height="18" fill="#d84b35"/><circle cx="270" cy="59" r="3" fill="#f2c14e"/>
+      <rect x="28" y="52" width="30" height="18" fill="#2456a6"/><circle cx="36" cy="59" r="3" fill="#f2c14e"/>
+    </svg>
+    <div class="hb">
+      <div class="kicker">3 &middot; EAST ASIA &middot; BEIJING &mdash; THU</div>
+      <h2>Kim ends Beijing visit, heads home by train</h2>
+      <p>KCNA confirmed Thursday that Kim toured Tianjin on Wednesday, then left by armoured train for Pyongyang. Xi cited a &ldquo;new and important consensus&rdquo; after two hours of talks; it is the first such state visit since 1982.</p>
+      <div class="why"><b>WHY IT MATTERS</b> A warmer Beijing&ndash;Pyongyang axis lands as Washington courts both capitals.</div>
       <div class="srow"><span class="src">Reuters / KCNA</span><span class="badge b-conf">CONFIRMED</span></div>
-    </div>
-  </div>
-  <div class="hero">
-    <svg viewBox="0 0 320 90" preserveAspectRatio="none" aria-label="UN scales over cedar and ruined village">
-      <rect width="320" height="90" fill="#dfe9e4"/>
-      <rect x="0" y="70" width="320" height="20" fill="#b9c9bd"/>
-      <path d="M20 70 L44 44 L60 58 L78 40 L96 70 Z" fill="#8a7f6a"/>
-      <path d="M226 70 L246 46 L264 60 L282 44 L302 70 Z" fill="#8a7f6a"/>
-      <g stroke="#2456a6" stroke-width="4"><line x1="160" y1="12" x2="160" y2="62"/><line x1="104" y1="24" x2="216" y2="24"/></g>
-      <circle cx="160" cy="14" r="6" fill="#2456a6"/>
-      <path d="M104 24 L88 44 M104 24 L120 44" stroke="#2456a6" stroke-width="2.5"/>
-      <path d="M216 24 L200 44 M216 24 L232 44" stroke="#2456a6" stroke-width="2.5"/>
-      <path d="M84 44 Q104 56 124 44 Z" fill="#c9a24b"/><path d="M196 44 Q216 56 236 44 Z" fill="#c9a24b"/>
-      <rect x="146" y="62" width="28" height="6" fill="#2456a6"/>
-      <path d="M160 68 L160 84 M148 84 L172 84" stroke="#2456a6" stroke-width="3"/>
-      <path d="M34 84 Q40 74 46 84 M268 84 Q274 74 280 84" stroke="#1e7a3c" stroke-width="3" fill="none"/>
-    </svg>
-    <div class="hb">
-      <div class="kicker">3 &middot; MIDDLE EAST &middot; LEBANON &mdash; REPORT TUE</div>
-      <h2>UN: war crimes in Lebanon, on both sides</h2>
-      <p>Tuesday&rsquo;s 188-page report finds reasonable grounds Israel committed war crimes and possibly crimes against humanity; Hezbollah attacks were also war crimes. Geneva clashed Wednesday; Israel rejects it.</p>
-      <div class="srow"><span class="src">UN OHCHR</span><span class="badge b-off">OFFICIAL</span></div>
     </div>
   </div>
 </div>
 <div class="cards">
   <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Boat in waves with life ring">
-      <rect width="200" height="60" fill="#9fc4d8"/>
-      <path d="M0 38 Q25 30 50 38 T100 38 T150 38 T200 38 L200 60 L0 60 Z" fill="#2f6f9f"/>
-      <path d="M0 46 Q25 40 50 46 T100 46 T150 46 T200 46 L200 60 L0 60 Z" fill="#245a82"/>
-      <path d="M52 36 L148 36 L136 48 L64 48 Z" fill="#6b4a2b"/>
-      <rect x="92" y="22" width="5" height="14" fill="#4a3421"/><path d="M97 22 L118 33 L97 33 Z" fill="#f5f0e1"/>
-      <circle cx="168" cy="30" r="9" fill="#fff"/><circle cx="168" cy="30" r="5" fill="#9fc4d8"/>
-      <path d="M161 24 l4 4 M175 24 l-4 4 M161 36 l4-4 M175 36 l-4-4" stroke="#d84b35" stroke-width="3"/>
-      <circle cx="30" cy="14" r="7" fill="#f2c14e"/>
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Scales of justice over cedar hills">
+      <rect width="200" height="70" fill="#dfe9e4"/>
+      <path d="M0 56 L36 34 L62 48 L86 30 L110 56 Z" fill="#8a7f6a"/><path d="M96 56 L126 36 L150 48 L172 34 L200 56 Z" fill="#7d7260"/>
+      <g stroke="#2456a6" stroke-width="4"><line x1="100" y1="10" x2="100" y2="48"/><line x1="56" y1="20" x2="144" y2="20"/></g>
+      <circle cx="100" cy="12" r="6" fill="#2456a6"/>
+      <path d="M56 20 L42 38 M56 20 L70 38 M144 20 L130 38 M144 20 L158 38" stroke="#2456a6" stroke-width="2.5"/>
+      <path d="M38 38 Q56 50 74 38 Z" fill="#c9a24b"/><path d="M126 38 Q144 50 162 38 Z" fill="#c9a24b"/>
+      <rect x="88" y="48" width="24" height="5" fill="#2456a6"/>
+      <path d="M28 62 Q34 52 40 62 M160 62 Q166 52 172 62" stroke="#1e7a3c" stroke-width="3" fill="none"/>
     </svg>
     <div class="cb">
-      <div class="kicker">4 &middot; AFRICA &middot; NOUADHIBOU &mdash; THU CHECKS</div>
-      <h3>Boat toll disputed: 100+ feared, 224 claimed</h3>
-      <p>IOM Wednesday: 100+ feared dead; 176 reached Mauritania. Bargny official: 395 aboard, 171 survived. No manifest; checks go on Thursday.</p>
-      <div class="srow"><span class="src">IOM / BBC</span><span class="badge b-rep">REPORTED</span></div>
+      <div class="kicker">4 &middot; MIDDLE EAST &middot; LEBANON &mdash; THU</div>
+      <h3>UN urges arms tied to law; Israel rejects Lebanon report</h3>
+      <p>Tuesday&rsquo;s report found grounds for war crimes by both sides. T&uuml;rk pressed the point Wednesday; Israel&rsquo;s rejection hardens Thursday.</p>
+      <div class="srow"><span class="src">UN OHCHR / Reuters</span><span class="badge b-off">OFFICIAL</span></div>
     </div>
   </div>
   <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Tents in rain by hospital">
-      <rect width="200" height="60" fill="#aebdc9"/>
-      <g stroke="#3d6f9f" stroke-width="2.5"><path d="M20 4 L14 16 M48 4 L42 16 M76 4 L70 16 M104 4 L98 16 M132 4 L126 16 M160 4 L154 16 M186 4 L180 16"/></g>
-      <path d="M14 52 L38 34 L62 52 Z" fill="#e8dfc8"/><path d="M66 52 L90 36 L114 52 Z" fill="#d8cdb2"/>
-      <path d="M118 52 L138 38 L158 52 Z" fill="#e8dfc8"/>
-      <rect x="162" y="26" width="30" height="26" fill="#f5f0e1"/><path d="M177 30 v12 M171 36 h12" stroke="#d84b35" stroke-width="4"/>
-      <path d="M0 52 Q50 48 100 52 T200 52 L200 60 L0 60 Z" fill="#5b7d99"/>
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Tents in rain by hospital">
+      <rect width="200" height="70" fill="#aebdc9"/>
+      <g stroke="#3d6f9f" stroke-width="2.5"><path d="M18 4 L12 18 M46 4 L40 18 M74 4 L68 18 M102 4 L96 18 M130 4 L124 18 M158 4 L152 18 M184 4 L178 18"/></g>
+      <path d="M12 60 L38 38 L64 60 Z" fill="#e8dfc8"/><path d="M68 60 L94 40 L120 60 Z" fill="#d8cdb2"/><path d="M122 60 L144 44 L166 60 Z" fill="#e8dfc8"/>
+      <rect x="168" y="28" width="28" height="32" fill="#f6f1e2"/><path d="M182 33 v14 M175 40 h14" stroke="#d84b35" stroke-width="4"/>
+      <path d="M0 60 Q50 55 100 60 T200 60 L200 70 L0 70 Z" fill="#5b7d99"/>
     </svg>
     <div class="cb">
       <div class="kicker">5 &middot; MIDDLE EAST &middot; GAZA &mdash; THU</div>
-      <h3>Storm floods 20,000 Gaza tents</h3>
-      <p>Rain since Tuesday; Nasser Hospital halted emergency care Wednesday. 2,000+ buildings at risk as floodwater mixes with sewage.</p>
-      <div class="srow"><span class="src">Al Jazeera / Reuters</span><span class="badge b-conf">CONFIRMED</span></div>
+      <h3>Winter storm floods 20,000 Gaza tents</h3>
+      <p>Second day of rain Thursday; Nasser Hospital halted emergency care. 2,000+ buildings at risk as floodwater mixes with sewage.</p>
+      <div class="srow"><span class="src">Reuters</span><span class="badge b-conf">CONFIRMED</span></div>
     </div>
   </div>
   <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Parliament dome with ballot">
-      <rect width="200" height="60" fill="#e8e2cf"/>
-      <path d="M60 34 Q100 6 140 34 Z" fill="#b98a3e"/><rect x="96" y="10" width="8" height="8" fill="#8a5a12"/>
-      <g fill="#8a7f6a"><rect x="58" y="34" width="8" height="18"/><rect x="76" y="34" width="8" height="18"/><rect x="94" y="34" width="8" height="18"/><rect x="112" y="34" width="8" height="18"/><rect x="130" y="34" width="8" height="18"/></g>
-      <rect x="52" y="52" width="96" height="4" fill="#6b5f4a"/>
-      <rect x="158" y="30" width="30" height="24" rx="2" fill="#fff"/><path d="M164 42 l6 6 l12-14" stroke="#1e7a3c" stroke-width="4" fill="none"/>
-      <rect x="12" y="34" width="26" height="20" rx="2" fill="#fff"/><path d="M17 42 l5 5 l9-10" stroke="#a02c22" stroke-width="3.5" fill="none"/>
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Parliament dome with ballot">
+      <rect width="200" height="70" fill="#e8e2cf"/>
+      <path d="M56 40 Q100 8 144 40 Z" fill="#b98a3e"/><rect x="96" y="12" width="8" height="9" fill="#8a5a12"/>
+      <g fill="#8a7f6a"><rect x="54" y="40" width="8" height="20"/><rect x="72" y="40" width="8" height="20"/><rect x="90" y="40" width="8" height="20"/><rect x="108" y="40" width="8" height="20"/><rect x="126" y="40" width="8" height="20"/></g>
+      <rect x="48" y="60" width="104" height="4" fill="#6b5f4a"/>
+      <rect x="160" y="32" width="32" height="28" rx="2" fill="#fff"/><path d="M166 46 l6 6 l12-14" stroke="#1e7a3c" stroke-width="4" fill="none"/>
+      <rect x="10" y="38" width="28" height="24" rx="2" fill="#fff"/><path d="M15 48 l5 5 l9-10" stroke="#a02c22" stroke-width="3.5" fill="none"/>
     </svg>
     <div class="cb">
       <div class="kicker">6 &middot; SOUTH ASIA &middot; DELHI &mdash; VOTES THU</div>
@@ -198,218 +208,222 @@
     </div>
   </div>
   <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Capitol dome with files">
-      <rect width="200" height="60" fill="#dfe6ee"/>
-      <path d="M74 30 Q100 8 126 30 Z" fill="#5b6b82"/><rect x="97" y="6" width="6" height="8" fill="#3d4a5f"/>
-      <g fill="#8fa0b8"><rect x="66" y="30" width="7" height="16"/><rect x="80" y="30" width="7" height="16"/><rect x="94" y="30" width="7" height="16"/><rect x="108" y="30" width="7" height="16"/><rect x="122" y="30" width="7" height="16"/></g>
-      <rect x="60" y="46" width="80" height="4" fill="#3d4a5f"/>
-      <rect x="148" y="18" width="36" height="34" rx="2" fill="#fff"/><rect x="154" y="24" width="24" height="3" fill="#8fa0b8"/><rect x="154" y="30" width="24" height="3" fill="#8fa0b8"/><rect x="154" y="36" width="16" height="3" fill="#8fa0b8"/>
-      <path d="M160 46 l5 5 l9-10" stroke="#2456a6" stroke-width="3.5" fill="none"/>
-      <rect x="16" y="24" width="28" height="28" rx="2" fill="#f5f0e1"/><rect x="21" y="30" width="18" height="3" fill="#b9b0a0"/><rect x="21" y="36" width="18" height="3" fill="#b9b0a0"/>
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Chessboard with clock">
+      <rect width="200" height="70" fill="#e8e2cf"/>
+      <rect x="26" y="12" width="88" height="46" fill="#8a6b42"/>
+      <g fill="#e8dfc8"><rect x="26" y="12" width="14.6" height="11.5"/><rect x="55" y="12" width="14.6" height="11.5"/><rect x="85" y="12" width="14.6" height="11.5"/><rect x="41" y="23.5" width="14.6" height="11.5"/><rect x="70" y="23.5" width="14.6" height="11.5"/><rect x="100" y="23.5" width="14.6" height="11.5"/><rect x="26" y="35" width="14.6" height="11.5"/><rect x="55" y="35" width="14.6" height="11.5"/><rect x="85" y="35" width="14.6" height="11.5"/><rect x="41" y="46.5" width="14.6" height="11.5"/><rect x="70" y="46.5" width="14.6" height="11.5"/><rect x="100" y="46.5" width="14.6" height="11.5"/></g>
+      <path d="M48 22 q3-7 7 0 l-1 7 h-5 Z" fill="#1a1712"/><path d="M88 48 q3-7 7 0 l-1 7 h-5 Z" fill="#fff" stroke="#1a1712" stroke-width="1.2"/>
+      <rect x="130" y="18" width="56" height="30" rx="4" fill="#3d4a5f"/>
+      <circle cx="146" cy="33" r="10" fill="#f6f1e2"/><circle cx="170" cy="33" r="10" fill="#f6f1e2"/>
+      <path d="M146 33 L146 26 M170 33 L176 29" stroke="#1a1712" stroke-width="2"/>
+      <text x="158" y="62" text-anchor="middle" font-size="10" font-weight="bold" fill="#a02c22">4.5 &ndash; 2.5</text>
     </svg>
     <div class="cb">
-      <div class="kicker">7 &middot; N. AMERICA &middot; WASHINGTON &mdash; THU</div>
+      <div class="kicker">7 &middot; EUROPE &middot; GENEVA &mdash; GAME 8 THU</div>
+      <h3>Gukesh must win: Game 8 today</h3>
+      <p>Sindarov leads 4.5&ndash;2.5 after Wednesday&rsquo;s draw. Gukesh has White in Geneva Thursday; first to 7.5 takes the title.</p>
+      <div class="srow"><span class="src">FIDE</span><span class="badge b-conf">CONFIRMED</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Spacecraft slingshot past Earth">
+      <rect width="200" height="70" fill="#141c30"/>
+      <circle cx="172" cy="54" r="32" fill="#3d7ab8"/><path d="M150 36 Q172 27 192 40 Q174 47 158 47 Z" fill="#4fae62"/>
+      <path d="M6 16 Q90 6 152 40 Q110 60 58 58" stroke="#e8b34b" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+      <g transform="rotate(-18 92 28)"><rect x="80" y="22" width="24" height="12" rx="3" fill="#c9d4e4"/><rect x="55" y="25" width="23" height="6" fill="#2456a6"/><rect x="106" y="25" width="23" height="6" fill="#2456a6"/><circle cx="92" cy="28" r="4" fill="#e8b34b"/></g>
+      <g fill="#fff"><circle cx="22" cy="10" r="1.6"/><circle cx="58" cy="8" r="1.4"/><circle cx="130" cy="12" r="1.6"/><circle cx="188" cy="10" r="1.4"/><circle cx="34" cy="56" r="1.4"/></g>
+      <path d="M58 58 l-9 2 M58 58 l-3 9" stroke="#e8b34b" stroke-width="2.5"/>
+    </svg>
+    <div class="cb">
+      <div class="kicker">8 &middot; SPACE &middot; OVER AFRICA &mdash; THU NIGHT</div>
+      <h3>Clipper slingshots past Earth tonight</h3>
+      <p>Closest approach 20:14 UTC Thursday, about 3,200 km west of Africa. All 9 instruments test en route to Jupiter, due 2030.</p>
+      <div class="srow"><span class="src">NASA</span><span class="badge b-due">DUE</span></div>
+    </div>
+  </div>
+</div>
+<div class="cards">
+  <div class="card">
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Capitol dome with files">
+      <rect width="200" height="70" fill="#dfe6ee"/>
+      <path d="M70 36 Q100 10 130 36 Z" fill="#5b6b82"/><rect x="97" y="7" width="6" height="9" fill="#3d4a5f"/>
+      <g fill="#8fa0b8"><rect x="62" y="36" width="7" height="19"/><rect x="77" y="36" width="7" height="19"/><rect x="92" y="36" width="7" height="19"/><rect x="107" y="36" width="7" height="19"/><rect x="122" y="36" width="7" height="19"/></g>
+      <rect x="56" y="55" width="88" height="4" fill="#3d4a5f"/>
+      <rect x="150" y="20" width="38" height="38" rx="2" fill="#fff"/><rect x="156" y="27" width="26" height="3" fill="#8fa0b8"/><rect x="156" y="33" width="26" height="3" fill="#8fa0b8"/><rect x="156" y="39" width="17" height="3" fill="#8fa0b8"/>
+      <path d="M163 50 l5 5 l9-10" stroke="#2456a6" stroke-width="3.5" fill="none"/>
+      <rect x="14" y="28" width="30" height="30" rx="2" fill="#f6f1e2"/><rect x="19" y="34" width="20" height="3" fill="#b9b0a0"/><rect x="19" y="40" width="20" height="3" fill="#b9b0a0"/>
+    </svg>
+    <div class="cb">
+      <div class="kicker">9 &middot; N. AMERICA &middot; WASHINGTON &mdash; THU</div>
       <h3>Epstein files bill lands on Trump&rsquo;s desk</h3>
       <p>Senate unanimous Wednesday; House 419&ndash;4 Tuesday. Survivors could sue the DOJ. Signing unclear Thursday; DOJ calls it flawed.</p>
       <div class="srow"><span class="src">AP / CNN</span><span class="badge b-conf">CONFIRMED</span></div>
     </div>
   </div>
   <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Closed border gate">
-      <rect width="200" height="60" fill="#cfe0d8"/>
-      <rect x="0" y="48" width="200" height="12" fill="#7d8f86"/>
-      <rect x="26" y="18" width="10" height="32" fill="#3d4a5f"/><rect x="164" y="18" width="10" height="32" fill="#3d4a5f"/>
-      <rect x="36" y="26" width="128" height="8" fill="#d84b35"/>
-      <g fill="#fff"><rect x="52" y="26" width="10" height="8"/><rect x="82" y="26" width="10" height="8"/><rect x="112" y="26" width="10" height="8"/><rect x="142" y="26" width="10" height="8"/></g>
-      <rect x="78" y="8" width="44" height="14" rx="2" fill="#191713"/><text x="100" y="18" text-anchor="middle" font-size="9" font-weight="bold" fill="#f5f0e1">CLOSED</text>
-      <path d="M48 44 L66 36 M66 44 L48 36" stroke="#a02c22" stroke-width="3"/>
-      <rect x="120" y="38" width="34" height="10" rx="2" fill="#5b6b82"/>
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Closed border gate">
+      <rect width="200" height="70" fill="#cfe0d8"/>
+      <rect x="0" y="56" width="200" height="14" fill="#7d8f86"/>
+      <rect x="24" y="20" width="10" height="38" fill="#3d4a5f"/><rect x="166" y="20" width="10" height="38" fill="#3d4a5f"/>
+      <rect x="34" y="30" width="132" height="9" fill="#d84b35"/>
+      <g fill="#fff"><rect x="50" y="30" width="10" height="9"/><rect x="80" y="30" width="10" height="9"/><rect x="110" y="30" width="10" height="9"/><rect x="140" y="30" width="10" height="9"/></g>
+      <rect x="76" y="8" width="48" height="15" rx="2" fill="#1a1712"/><text x="100" y="19" text-anchor="middle" font-size="9" font-weight="bold" fill="#f6f1e2">CLOSED</text>
+      <path d="M48 52 L66 44 M66 52 L48 44" stroke="#a02c22" stroke-width="3"/>
+      <rect x="120" y="45" width="36" height="11" rx="2" fill="#5b6b82"/>
     </svg>
     <div class="cb">
-      <div class="kicker">8 &middot; EUROPE &middot; NARVA &mdash; DAY 3 THU</div>
+      <div class="kicker">10 &middot; EUROPE &middot; NARVA &mdash; DAY 3 THU</div>
       <h3>Estonia shuts Russia border for 6+ months</h3>
       <p>All road crossings closed since Tuesday; review in six months, no reopen date. Tallinn blames sabotage; Moscow denies it.</p>
       <div class="srow"><span class="src">ERR / AP</span><span class="badge b-conf">CONFIRMED</span></div>
     </div>
   </div>
-</div>
-<div class="cards">
   <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Spacecraft slingshot past Earth">
-      <rect width="200" height="60" fill="#141c30"/>
-      <circle cx="170" cy="46" r="30" fill="#3d7ab8"/><path d="M150 30 Q170 22 188 34 Q172 40 158 40 Z" fill="#4fae62"/>
-      <path d="M8 14 Q90 6 150 34 Q110 52 60 50" stroke="#e8b34b" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
-      <g transform="rotate(-18 92 26)"><rect x="80" y="20" width="24" height="12" rx="3" fill="#c9d4e4"/><rect x="56" y="23" width="22" height="6" fill="#2456a6"/><rect x="106" y="23" width="22" height="6" fill="#2456a6"/><circle cx="92" cy="26" r="4" fill="#e8b34b"/></g>
-      <g fill="#fff"><circle cx="24" cy="10" r="1.6"/><circle cx="60" cy="8" r="1.4"/><circle cx="130" cy="12" r="1.6"/><circle cx="186" cy="10" r="1.4"/><circle cx="36" cy="48" r="1.4"/></g>
-      <path d="M62 50 l-8 2 M62 50 l-3 8" stroke="#e8b34b" stroke-width="2.5"/>
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Flooded house in rain">
+      <rect width="200" height="70" fill="#b9c8d4"/>
+      <path d="M28 24 Q60 9 94 22 Q122 9 150 22 L150 33 L28 33 Z" fill="#5b6b82"/>
+      <g stroke="#3d6f9f" stroke-width="2.5"><path d="M42 35 L36 46 M70 35 L64 46 M98 35 L92 46 M126 35 L120 46"/></g>
+      <path d="M56 54 L86 36 L116 54 Z" fill="#a02c22"/><rect x="64" y="50" width="44" height="13" fill="#e8dfc8"/>
+      <rect x="81" y="54" width="10" height="9" fill="#3d4a5f"/>
+      <path d="M0 59 Q40 54 80 59 T160 59 T200 59 L200 70 L0 70 Z" fill="#3d6f9f"/>
+      <rect x="152" y="22" width="8" height="38" fill="#3d4a5f"/><rect x="152" y="31" width="15" height="3" fill="#d84b35"/><rect x="152" y="42" width="15" height="3" fill="#e8b34b"/>
     </svg>
     <div class="cb">
-      <div class="kicker">9 &middot; SPACE &middot; OVER AFRICA &mdash; THU NIGHT</div>
-      <h3>Clipper slingshots past Earth tonight</h3>
-      <p>Closest approach 20:14 UTC Thursday, about 3,200 km west of Africa. All 9 instruments test en route to Jupiter, due 2030.</p>
-      <div class="srow"><span class="src">NASA</span><span class="badge b-due">DUE</span></div>
-    </div>
-  </div>
-  <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Flooded house in rain">
-      <rect width="200" height="60" fill="#b9c8d4"/>
-      <path d="M30 22 Q60 8 92 20 Q120 8 148 20 L148 30 L30 30 Z" fill="#5b6b82"/>
-      <g stroke="#3d6f9f" stroke-width="2.5"><path d="M44 32 L38 42 M72 32 L66 42 M100 32 L94 42 M128 32 L122 42"/></g>
-      <path d="M58 46 L86 30 L114 46 Z" fill="#a02c22"/><rect x="66" y="42" width="40" height="12" fill="#e8dfc8"/>
-      <rect x="81" y="46" width="10" height="8" fill="#3d4a5f"/>
-      <path d="M0 50 Q40 45 80 50 T160 50 T200 50 L200 60 L0 60 Z" fill="#3d6f9f"/>
-      <rect x="150" y="20" width="8" height="32" fill="#3d4a5f"/><rect x="150" y="28" width="14" height="3" fill="#d84b35"/><rect x="150" y="38" width="14" height="3" fill="#e8b34b"/>
-    </svg>
-    <div class="cb">
-      <div class="kicker">10 &middot; N. AMERICA &middot; CALIFORNIA &mdash; THU</div>
+      <div class="kicker">11 &middot; N. AMERICA &middot; CALIFORNIA &mdash; THU</div>
       <h3>California counts flood damage, 1 presumed dead</h3>
       <p>Tuesday storm dropped about 10 inches on Thousand Oaks; records fell. A 72-year-old is missing in a Lake Sherwood debris flow.</p>
       <div class="srow"><span class="src">AP / NWS</span><span class="badge b-conf">CONFIRMED</span></div>
     </div>
   </div>
   <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Chessboard with clock">
-      <rect width="200" height="60" fill="#e8e2cf"/>
-      <g><rect x="30" y="10" width="84" height="42" fill="#8a6b42"/>
-      <rect x="30" y="10" width="14" height="10.5" fill="#e8dfc8"/><rect x="58" y="10" width="14" height="10.5" fill="#e8dfc8"/><rect x="86" y="10" width="14" height="10.5" fill="#e8dfc8"/>
-      <rect x="44" y="20.5" width="14" height="10.5" fill="#e8dfc8"/><rect x="72" y="20.5" width="14" height="10.5" fill="#e8dfc8"/><rect x="100" y="20.5" width="14" height="10.5" fill="#e8dfc8"/>
-      <rect x="30" y="31" width="14" height="10.5" fill="#e8dfc8"/><rect x="58" y="31" width="14" height="10.5" fill="#e8dfc8"/><rect x="86" y="31" width="14" height="10.5" fill="#e8dfc8"/>
-      <rect x="44" y="41.5" width="14" height="10.5" fill="#e8dfc8"/><rect x="72" y="41.5" width="14" height="10.5" fill="#e8dfc8"/><rect x="100" y="41.5" width="14" height="10.5" fill="#e8dfc8"/></g>
-      <path d="M52 20 q3-6 6 0 l-1 6 h-4 Z" fill="#191713"/><path d="M88 42 q3-6 6 0 l-1 6 h-4 Z" fill="#fff" stroke="#191713" stroke-width="1.2"/>
-      <rect x="132" y="16" width="52" height="28" rx="4" fill="#3d4a5f"/>
-      <circle cx="147" cy="30" r="9" fill="#f5f0e1"/><circle cx="169" cy="30" r="9" fill="#f5f0e1"/>
-      <path d="M147 30 L147 24 M169 30 L174 27" stroke="#191713" stroke-width="2"/>
-      <text x="158" y="54" text-anchor="middle" font-size="9" font-weight="bold" fill="#a02c22">4.5 &ndash; 2.5</text>
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Church with flame and candles">
+      <rect width="200" height="70" fill="#2b2438"/>
+      <path d="M60 62 L60 36 L100 18 L140 36 L140 62 Z" fill="#e8dfc8"/>
+      <path d="M100 7 v11 M94 12 h12" stroke="#e8b34b" stroke-width="3"/>
+      <rect x="92" y="44" width="16" height="18" fill="#3d4a5f"/>
+      <path d="M70 41 q4-9 9 0 q-4.5 3.5-9 0 M121 41 q4-9 9 0 q-4.5 3.5-9 0" fill="#e07856"/>
+      <path d="M148 62 L152 44 L156 62 Z" fill="#e07856"/><circle cx="152" cy="42" r="3" fill="#f2c14e"/>
+      <path d="M40 62 L44 46 L48 62 Z" fill="#e07856"/><circle cx="44" cy="44" r="2.6" fill="#f2c14e"/>
+      <rect x="0" y="62" width="200" height="8" fill="#1a1712"/>
+      <g fill="#f2c14e"><circle cx="28" cy="14" r="1.6"/><circle cx="172" cy="12" r="1.6"/><circle cx="188" cy="26" r="1.4"/></g>
     </svg>
     <div class="cb">
-      <div class="kicker">11 &middot; EUROPE &middot; GENEVA &mdash; GAME 8 THU</div>
-      <h3>Gukesh must win: Game 8 today</h3>
-      <p>Sindarov leads 4.5&ndash;2.5 after Wednesday&rsquo;s draw. Gukesh has White in Geneva at 15:00 Thursday; first to 7.5 takes the title.</p>
-      <div class="srow"><span class="src">FIDE / Lichess</span><span class="badge b-conf">CONFIRMED</span></div>
-    </div>
-  </div>
-  <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Island parliament with vote bars">
-      <rect width="200" height="60" fill="#a8d4e6"/>
-      <circle cx="172" cy="12" r="8" fill="#f2c14e"/>
-      <path d="M10 48 Q60 30 110 44 Q150 34 190 48 L190 60 L10 60 Z" fill="#3d8a5a"/>
-      <path d="M0 52 Q50 48 100 52 T200 52 L200 60 L0 60 Z" fill="#2f6f9f"/>
-      <path d="M62 40 L84 26 L106 40 Z" fill="#8a5a2b"/><rect x="68" y="38" width="32" height="10" fill="#e8dfc8"/>
-      <rect x="126" y="14" width="12" height="26" fill="#a02c22"/><rect x="142" y="24" width="12" height="16" fill="#5b6b82"/>
-      <path d="M122 40 L158 40" stroke="#191713" stroke-width="2"/>
-      <text x="132" y="11" text-anchor="middle" font-size="8" font-weight="bold" fill="#a02c22">81</text>
-      <text x="148" y="21" text-anchor="middle" font-size="8" font-weight="bold" fill="#5b6b82">25</text>
-    </svg>
-    <div class="cb">
-      <div class="kicker">12 &middot; OCEANIA &middot; BUKA &mdash; THU</div>
-      <h3>Bougainville vows to fight on after no vote</h3>
-      <p>PNG on Wednesday rejected ratification 81&ndash;25; 89 were needed. President Toroama Thursday: the goal is unchanged, by law and in peace.</p>
-      <div class="srow"><span class="src">Reuters / PINA</span><span class="badge b-conf">CONFIRMED</span></div>
-    </div>
-  </div>
-  <div class="card">
-    <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-label="Church with flame and candles">
-      <rect width="200" height="60" fill="#2b2438"/>
-      <path d="M64 52 L64 30 L100 14 L136 30 L136 52 Z" fill="#e8dfc8"/>
-      <path d="M100 6 v10 M95 11 h10" stroke="#e8b34b" stroke-width="3"/>
-      <rect x="92" y="36" width="16" height="16" fill="#3d4a5f"/>
-      <path d="M72 34 q4-8 8 0 q-4 3-8 0 M120 34 q4-8 8 0 q-4 3-8 0" fill="#e07856"/>
-      <path d="M146 52 L150 36 L154 52 Z" fill="#e07856"/><circle cx="150" cy="34" r="3" fill="#f2c14e"/>
-      <path d="M40 52 L44 38 L48 52 Z" fill="#e07856"/><circle cx="44" cy="36" r="2.6" fill="#f2c14e"/>
-      <rect x="0" y="52" width="200" height="8" fill="#191713"/>
-      <g fill="#f2c14e"><circle cx="30" cy="12" r="1.6"/><circle cx="170" cy="10" r="1.6"/><circle cx="186" cy="22" r="1.4"/></g>
-    </svg>
-    <div class="cb">
-      <div class="kicker">13 &middot; MIDDLE EAST &middot; TAYBEH &mdash; THU</div>
+      <div class="kicker">12 &middot; MIDDLE EAST &middot; TAYBEH &mdash; THU</div>
       <h3>Pope condemns West Bank church fires</h3>
       <p>Tuesday arson hit Taybeh, Aboud and Chariton monastery. Pope Leo Wednesday: &ldquo;racist and anti-Christian&rdquo;. Israel demolished 6 outposts.</p>
       <div class="srow"><span class="src">Reuters / The Pillar</span><span class="badge b-conf">CONFIRMED</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-label="Island parliament with vote bars">
+      <rect width="200" height="70" fill="#a8d4e6"/>
+      <circle cx="174" cy="13" r="9" fill="#f2c14e"/>
+      <path d="M8 56 Q60 36 112 52 Q152 41 192 56 L192 70 L8 70 Z" fill="#3d8a5a"/>
+      <path d="M0 61 Q50 57 100 61 T200 61 L200 70 L0 70 Z" fill="#2f6f9f"/>
+      <path d="M58 48 L82 32 L106 48 Z" fill="#8a5a2b"/><rect x="64" y="46" width="36" height="11" fill="#e8dfc8"/>
+      <rect x="126" y="16" width="12" height="30" fill="#a02c22"/><rect x="142" y="28" width="12" height="18" fill="#5b6b82"/>
+      <path d="M122 46 L158 46" stroke="#1a1712" stroke-width="2"/>
+      <text x="132" y="13" text-anchor="middle" font-size="8" font-weight="bold" fill="#a02c22">81</text>
+      <text x="148" y="25" text-anchor="middle" font-size="8" font-weight="bold" fill="#5b6b82">25</text>
+    </svg>
+    <div class="cb">
+      <div class="kicker">13 &middot; OCEANIA &middot; BUKA &mdash; THU</div>
+      <h3>Bougainville vows to fight on after no vote</h3>
+      <p>PNG on Wednesday rejected ratification 81&ndash;25; 89 were needed. President Toroama Thursday: the goal is unchanged, by law and in peace.</p>
+      <div class="srow"><span class="src">Reuters / PINA</span><span class="badge b-conf">CONFIRMED</span></div>
     </div>
   </div>
 </div>
 <div class="lower">
   <div class="mapbox">
     <div class="mt">WHERE IT HAPPENED &middot; PINS 1&ndash;13</div>
-    <svg viewBox="0 0 330 186" width="330" height="160" aria-label="World map with numbered pins">
-      <rect width="330" height="186" fill="#d7e5ee"/>
-      <g fill="#a9c4a4" stroke="#6f8f74" stroke-width="1.2">
-        <path d="M18 34 L70 22 L104 34 L98 58 L78 66 L84 82 L64 96 L48 84 L30 78 L20 58 Z"/>
-        <path d="M62 104 L86 100 L98 118 L90 152 L76 168 L66 140 L58 118 Z"/>
-        <path d="M150 30 L196 22 L214 36 L206 54 L188 60 L172 54 L158 60 L148 44 Z"/>
-        <path d="M152 68 L190 62 L208 78 L200 112 L182 138 L166 128 L154 100 Z"/>
-        <path d="M214 30 L286 24 L308 44 L296 66 L272 62 L262 80 L246 92 L232 76 L218 58 Z"/>
-        <path d="M268 118 L300 112 L312 128 L300 144 L274 140 Z"/>
+    <svg viewBox="0 0 336 190" width="336" height="160" aria-label="World map with numbered pins">
+      <rect width="336" height="190" fill="#d7e5ee"/>
+      <g fill="#b7cfae" stroke="#5f7f66" stroke-width="1.2" stroke-linejoin="round">
+        <path d="M8 38 L22 26 L44 20 L72 18 L92 24 L100 34 L92 42 L98 48 L88 56 L84 66 L74 70 L70 80 L62 86 L58 78 L48 74 L40 80 L34 72 L28 62 L20 56 L12 48 Z"/>
+        <path d="M62 90 L80 86 L94 94 L96 106 L86 116 L80 134 L74 154 L68 166 L62 150 L58 128 L56 106 Z"/>
+        <path d="M138 44 L146 34 L156 30 L164 36 L172 28 L184 30 L190 38 L184 46 L190 52 L182 58 L174 54 L168 62 L160 56 L152 60 L146 52 L138 52 Z"/>
+        <path d="M172 60 L180 66 L178 74 L170 72 Z"/>
+        <path d="M140 70 L160 62 L186 64 L202 72 L210 84 L204 100 L196 120 L188 138 L180 146 L172 132 L162 116 L152 100 L144 86 Z"/>
+        <path d="M206 104 L212 112 L208 126 L202 118 Z"/>
+        <path d="M192 34 L224 22 L262 18 L296 24 L314 36 L310 50 L296 54 L288 66 L278 62 L270 76 L260 86 L252 78 L244 88 L236 76 L226 72 L218 60 L206 48 L196 42 Z"/>
+        <path d="M204 62 L218 66 L216 78 L208 84 L202 74 Z"/>
+        <path d="M228 70 L242 72 L238 90 L230 96 L226 82 Z"/>
+        <path d="M258 88 L270 90 L268 102 L260 100 Z"/>
+        <path d="M262 122 L284 114 L304 120 L310 134 L300 146 L274 146 L260 136 Z"/>
+        <path d="M312 146 L320 142 L322 150 L314 154 Z"/>
+        <path d="M130 34 L138 30 L140 40 L132 44 Z"/>
       </g>
       <g font-size="9" font-weight="bold" text-anchor="middle">
-        <g><circle cx="196" cy="46" r="8" fill="#a02c22"/><text x="196" y="50" fill="#fff">1</text></g>
-        <g><circle cx="276" cy="56" r="8" fill="#a02c22"/><text x="276" y="60" fill="#fff">2</text></g>
-        <g><circle cx="206" cy="68" r="8" fill="#a02c22"/><text x="206" y="72" fill="#fff">3</text></g>
-        <g><circle cx="152" cy="86" r="8" fill="#a02c22"/><text x="152" y="90" fill="#fff">4</text></g>
-        <g><circle cx="198" cy="82" r="8" fill="#a02c22"/><text x="198" y="86" fill="#fff">5</text></g>
-        <g><circle cx="240" cy="74" r="8" fill="#a02c22"/><text x="240" y="78" fill="#fff">6</text></g>
-        <g><circle cx="76" cy="60" r="8" fill="#a02c22"/><text x="76" y="64" fill="#fff">7</text></g>
-        <g><circle cx="182" cy="34" r="8" fill="#a02c22"/><text x="182" y="38" fill="#fff">8</text></g>
-        <g><path d="M128 84 l2.6 5.4 5.9.8 -4.3 4.1 1 5.9 -5.2-2.8 -5.2 2.8 1-5.9 -4.3-4.1 5.9-.8 Z" fill="#6b3fa0"/><text x="128" y="80" fill="#6b3fa0">9</text></g>
-        <g><circle cx="36" cy="62" r="8" fill="#a02c22"/><text x="36" y="66" fill="#fff">10</text></g>
-        <g><circle cx="166" cy="52" r="8" fill="#a02c22"/><text x="166" y="56" fill="#fff">11</text></g>
-        <g><circle cx="304" cy="116" r="8" fill="#a02c22"/><text x="304" y="120" fill="#fff">12</text></g>
-        <g><circle cx="214" cy="78" r="8" fill="#a02c22"/><text x="214" y="82" fill="#fff">13</text></g>
+        <g><circle cx="190" cy="44" r="8" fill="#a02c22"/><text x="190" y="48" fill="#fff">1</text></g>
+        <g><circle cx="144" cy="84" r="8" fill="#a02c22"/><text x="144" y="88" fill="#fff">2</text></g>
+        <g><circle cx="284" cy="58" r="8" fill="#a02c22"/><text x="284" y="62" fill="#fff">3</text></g>
+        <g><circle cx="202" cy="70" r="8" fill="#a02c22"/><text x="202" y="74" fill="#fff">4</text></g>
+        <g><circle cx="192" cy="82" r="8" fill="#a02c22"/><text x="192" y="86" fill="#fff">5</text></g>
+        <g><circle cx="238" cy="78" r="8" fill="#a02c22"/><text x="238" y="82" fill="#fff">6</text></g>
+        <g><circle cx="164" cy="50" r="8" fill="#a02c22"/><text x="164" y="54" fill="#fff">7</text></g>
+        <g><path d="M118 96 l2.6 5.4 5.9.8 -4.3 4.1 1 5.9 -5.2-2.8 -5.2 2.8 1-5.9 -4.3-4.1 5.9-.8 Z" fill="#6b3fa0"/><text x="118" y="92" fill="#6b3fa0">8</text></g>
+        <g><circle cx="82" cy="62" r="8" fill="#a02c22"/><text x="82" y="66" fill="#fff">9</text></g>
+        <g><circle cx="180" cy="34" r="8" fill="#a02c22"/><text x="180" y="38" fill="#fff">10</text></g>
+        <g><circle cx="30" cy="64" r="8" fill="#a02c22"/><text x="30" y="68" fill="#fff">11</text></g>
+        <g><circle cx="212" cy="80" r="8" fill="#a02c22"/><text x="212" y="84" fill="#fff">12</text></g>
+        <g><circle cx="314" cy="104" r="8" fill="#a02c22"/><text x="314" y="108" fill="#fff">13</text></g>
       </g>
     </svg>
-    <div class="mc">1 Kyiv &middot; 2 Tianjin &middot; 3 Lebanon &middot; 4 Nouadhibou &middot; 5 Gaza &middot; 6 Delhi &middot; 7 Washington &middot; 8 Narva &middot; 9 Clipper (Atlantic) &middot; 10 California &middot; 11 Geneva &middot; 12 Bougainville &middot; 13 Taybeh</div>
+    <div class="mc">1 Kyiv &middot; 2 Off Mauritania &middot; 3 Beijing &middot; 4 Lebanon &middot; 5 Gaza &middot; 6 Delhi &middot; 7 Geneva &middot; 8 Clipper (Atlantic) &middot; 9 Washington &middot; 10 Narva &middot; 11 California &middot; 12 Taybeh &middot; 13 Bougainville</div>
   </div>
   <div class="briefs">
     <div class="bt">THE REST OF THE DAY &middot; BRIEFS 14&ndash;48</div>
     <div class="bcols">
       <div class="bcol">
-        <div class="brief"><span class="bn">14</span> <b>FORT HOOD</b> &mdash; Execution set Thu 13:00 CT &mdash; AP &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">15</span> <b>OMAHA</b> &mdash; Buffett tributes; died Tue, 96 &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">16</span> <b>MADRID</b> &mdash; PP+Vox 184 Sun; talks Thu &mdash; Xinhua &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">17</span> <b>TEHRAN</b> &mdash; Iran Starlink use disputed &mdash; WaPo &middot; CLAIM</div>
-        <div class="brief"><span class="bn">18</span> <b>JERUSALEM</b> &mdash; Eisenkot 48/61; deadline Sun &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">19</span> <b>RIYADH</b> &mdash; Missile debris hurts 4 Thu &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">20</span> <b>HORN</b> &mdash; Famine warnings flashing red Wed &mdash; UN &middot; OFFICIAL</div>
-        <div class="brief"><span class="bn">21</span> <b>CAPE TOWN</b> &mdash; 122 bodies in fraud probe Wed &mdash; BBC &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">22</span> <b>KINSHASA</b> &mdash; Cobalt halt Mon; day 4 Thu &mdash; AP &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">23</span> <b>PORT-AU-PRINCE</b> &mdash; 1.5M displaced, record Tue &mdash; IOM &middot; OFFICIAL</div>
-        <div class="brief"><span class="bn">24</span> <b>CANBERRA</b> &mdash; GDP 1.9% Wed, misses forecast &mdash; ABS &middot; OFFICIAL</div>
-        <div class="brief"><span class="bn">25</span> <b>PORT VILA</b> &mdash; Tuna limit 56,096t debated Thu &mdash; PINA &middot; REPORTED</div>
-        <div class="brief"><span class="bn">26</span> <b>BANGKOK</b> &mdash; Thaksin acquittal upheld Wed &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">27</span> <b>PYONGYANG</b> &mdash; Delegation flies to Russia Wed &mdash; Reuters &middot; REPORTED</div>
-        <div class="brief"><span class="bn">28</span> <b>GLOBAL</b> &mdash; November past 2&deg;C, data Wed &mdash; AP &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">29</span> <b>SPACE</b> &mdash; Gaia map: 2.8bn objects Wed &mdash; ESA &middot; OFFICIAL</div>
-        <div class="brief"><span class="bn">30</span> <b>MARKETS</b> &mdash; Brent $95.33 Thu on Hormuz &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">31</span> <b>BRUSSELS</b> &mdash; NATO split on intercepts Wed &mdash; AP &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">14</span> <b>HORMUZ</b> &mdash; Brent $95&ndash;96 Thu; mine hits claimed &mdash; Reuters &middot; CLAIM</div>
+        <div class="brief"><span class="bn">15</span> <b>FORT HOOD</b> &mdash; Execution set Thu 13:00 CT &mdash; AP &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">16</span> <b>SPACE</b> &mdash; Gaia map: 2.8bn objects, mining Thu &mdash; ESA &middot; OFFICIAL</div>
+        <div class="brief"><span class="bn">17</span> <b>KINSHASA</b> &mdash; Cobalt halt Mon; day 4 Thu &mdash; AP &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">18</span> <b>RIYADH</b> &mdash; Saudi&ndash;Qatar defence pact Tue &mdash; SPA &middot; OFFICIAL</div>
+        <div class="brief"><span class="bn">19</span> <b>GAZA</b> &mdash; Meningitis 530+ cases since Oct &mdash; Reuters &middot; REPORTED</div>
+        <div class="brief"><span class="bn">20</span> <b>PYONGYANG</b> &mdash; Delegation flies to Russia Wed &mdash; Reuters &middot; REPORTED</div>
+        <div class="brief"><span class="bn">21</span> <b>KYIV</b> &mdash; Peace-talks prep, Sybiha Wed &mdash; AnewZ &middot; REPORTED</div>
+        <div class="brief"><span class="bn">22</span> <b>PARIS</b> &mdash; Shadow-fleet meeting Fri &mdash; AnewZ &middot; DUE</div>
+        <div class="brief"><span class="bn">23</span> <b>BRUSSELS</b> &mdash; Rutte: 50,000+ Russian losses/mo &mdash; NATO &middot; CLAIM</div>
+        <div class="brief"><span class="bn">24</span> <b>GLOBAL</b> &mdash; Disability Day: CRPD at 20 Thu &mdash; UN &middot; OFFICIAL</div>
+        <div class="brief"><span class="bn">25</span> <b>CANARIES</b> &mdash; 8,200 arrivals in 12 Nov days &mdash; UNHCR &middot; OFFICIAL</div>
+        <div class="brief"><span class="bn">26</span> <b>PORT VILA</b> &mdash; Tuna limit 56,096t debated Thu &mdash; PINA &middot; REPORTED</div>
+        <div class="brief"><span class="bn">27</span> <b>LONDON</b> &mdash; Tottenham v Fulham Thu night &mdash; LiveScore &middot; DUE</div>
+        <div class="brief"><span class="bn">28</span> <b>WASHINGTON</b> &mdash; Fed decides Dec 9; jobs Fri &mdash; Reuters &middot; DUE</div>
+        <div class="brief"><span class="bn">29</span> <b>JERUSALEM</b> &mdash; Nvidia 200k-GPU build faces grid test &mdash; AP &middot; REPORTED</div>
+        <div class="brief"><span class="bn">30</span> <b>OMAHA</b> &mdash; Buffett tributes pour in Thu &mdash; Reuters &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">31</span> <b>MADRID</b> &mdash; PP+Vox 184 Sun; talks Thu &mdash; Xinhua &middot; CONFIRMED</div>
       </div>
       <div class="bcol">
-        <div class="brief"><span class="bn">32</span> <b>PARIS</b> &mdash; Shadow-fleet meeting Fri &mdash; AnewZ &middot; DUE</div>
-        <div class="brief"><span class="bn">33</span> <b>LONDON</b> &mdash; Parliament bans smart glasses Wed &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">34</span> <b>NEWCASTLE</b> &mdash; Barnes brace beats Man Utd Wed &mdash; LiveScore &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">35</span> <b>LONDON</b> &mdash; Tottenham v Fulham Thu night &mdash; LiveScore &middot; DUE</div>
-        <div class="brief"><span class="bn">36</span> <b>RIYADH</b> &mdash; Saudi&ndash;Qatar defence pact Tue &mdash; SPA &middot; OFFICIAL</div>
-        <div class="brief"><span class="bn">37</span> <b>DUBAI</b> &mdash; UAE quits Sudan Quad Wed &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">38</span> <b>BEIRUT</b> &mdash; Lebanon seeks UNIFIL extension &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">39</span> <b>KYIV</b> &mdash; Peace-talks prep, Sybiha Wed &mdash; AnewZ &middot; REPORTED</div>
-        <div class="brief"><span class="bn">40</span> <b>KYIV</b> &mdash; Opera bassist, 80, killed Wed &mdash; Reuters &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">41</span> <b>GAZA</b> &mdash; Meningitis 530+ cases since Oct &mdash; Reuters &middot; REPORTED</div>
-        <div class="brief"><span class="bn">42</span> <b>DELHI</b> &mdash; Quota still needs state ratification &mdash; IANS &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">43</span> <b>SEOUL</b> &mdash; Exports hit record $121.6bn, Tue &mdash; AP &middot; CONFIRMED</div>
-        <div class="brief"><span class="bn">44</span> <b>CANARIES</b> &mdash; 8,200 arrivals in 12 Nov days &mdash; UNHCR &middot; OFFICIAL</div>
-        <div class="brief"><span class="bn">45</span> <b>HORMUZ</b> &mdash; Two tankers hit mines, IRGC says &mdash; IRGC &middot; CLAIM</div>
-        <div class="brief"><span class="bn">46</span> <b>WASHINGTON</b> &mdash; Fed decides Dec 9; jobs Fri &mdash; Reuters &middot; DUE</div>
-        <div class="brief"><span class="bn">47</span> <b>GLOBAL</b> &mdash; Disability Day: CRPD at 20 Thu &mdash; UN &middot; OFFICIAL</div>
-        <div class="brief"><span class="bn">48</span> <b>OXFORD</b> &mdash; &lsquo;Slopaganda&rsquo; word of year Tue &mdash; OUP &middot; OFFICIAL</div>
+        <div class="brief"><span class="bn">32</span> <b>TIRANA</b> &mdash; Police probe after clashes, Thu &mdash; Reuters &middot; REPORTED</div>
+        <div class="brief"><span class="bn">33</span> <b>JERUSALEM</b> &mdash; Eisenkot 48/61; deadline Sun &mdash; Reuters &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">34</span> <b>HORN</b> &mdash; Famine warnings flashing red Wed &mdash; UN &middot; OFFICIAL</div>
+        <div class="brief"><span class="bn">35</span> <b>CAPE TOWN</b> &mdash; 122 bodies in fraud probe Wed &mdash; BBC &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">36</span> <b>GLOBAL</b> &mdash; November past 2&deg;C, data Wed &mdash; AP &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">37</span> <b>LONDON</b> &mdash; Parliament bans smart glasses Wed &mdash; Reuters &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">38</span> <b>DUBAI</b> &mdash; UAE quits Sudan Quad Wed &mdash; Reuters &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">39</span> <b>BEIRUT</b> &mdash; Lebanon seeks UNIFIL extension &mdash; Reuters &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">40</span> <b>TEHRAN</b> &mdash; Iran Starlink use disputed &mdash; WaPo &middot; CLAIM</div>
+        <div class="brief"><span class="bn">41</span> <b>ASIA MARKETS</b> &mdash; Nikkei +0.46%, KOSPI +1.22% Thu &mdash; AP &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">42</span> <b>KYIV</b> &mdash; Opera bassist, 80, killed Wed &mdash; Reuters &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">43</span> <b>GAZA</b> &mdash; Winter clothing stocks under 1% &mdash; UN OCHA &middot; OFFICIAL</div>
+        <div class="brief"><span class="bn">44</span> <b>DELHI</b> &mdash; Quota still needs state ratification &mdash; IANS &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">45</span> <b>NEWCASTLE</b> &mdash; Barnes brace beats Man Utd Wed &mdash; LiveScore &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">46</span> <b>BANGKOK</b> &mdash; Thaksin acquittal upheld Wed &mdash; Reuters &middot; CONFIRMED</div>
+        <div class="brief"><span class="bn">47</span> <b>SHANGHAI</b> &mdash; Champions League Two Thu &mdash; AFC &middot; DUE</div>
+        <div class="brief"><span class="bn">48</span> <b>CANBERRA</b> &mdash; GDP 1.9% Wed, misses forecast &mdash; ABS &middot; OFFICIAL</div>
       </div>
     </div>
   </div>
 </div>
 <div class="datecheck">
   <div class="dt">DATE CHECK &middot; BIG, BUT NOT THURSDAY&rsquo;S</div>
-  <p>&#10007; MSF clinic strike, 2 staff killed &mdash; Fri 27 Nov &nbsp;&middot;&nbsp; &#10007; Myanmar bus crash, 24 dead &mdash; Sun 29 Nov &nbsp;&middot;&nbsp; &#10007; Alaska M7.4 quake &mdash; Sun 29 Nov &nbsp;&middot;&nbsp; &#10007; Mexico M6.8 quake &mdash; Mon 30 Nov &nbsp;&middot;&nbsp; &#10007; Sarkozy 5-year term upheld &mdash; Mon 30 Nov &nbsp;&middot;&nbsp; &#10007; Swiss arms vote 54.3% &mdash; Sun 29 Nov. Tue/Wed antecedents above carry their dates.</p>
+  <p>&#10007; Warren Buffett died Tue 1 Dec, 96 &nbsp;&middot;&nbsp; &#10007; Alaska M7.4 quake Sun 29 Nov &nbsp;&middot;&nbsp; &#10007; Mexico M6.8 quake Mon 30 Nov &nbsp;&middot;&nbsp; &#10007; Kim arrived Beijing Tue 1 Dec &nbsp;&middot;&nbsp; &#10007; MSF clinic strike Fri 27 Nov &nbsp;&middot;&nbsp; &#10007; &lsquo;Slopaganda&rsquo; word of year Tue. Tue/Wed antecedents above carry their dates.</p>
 </div>
 <div class="footer">
-  <span class="fl">Every story happened or was first reported Thu 3 Dec unless its date is shown. Scenes are original drawings, not photographs. Sources named on each story.</span>
-  <span class="fr">48 STORIES &middot; 11 REGIONS &middot; 13 SCENES</span>
+  <span class="fl">Every story happened or was first reported Thu 3 Dec unless its date is shown. Scenes are drawn, not photographs. Sources named on each story.</span>
+  <span class="fr">48 STORIES &middot; 10 REGIONS &middot; 13 SCENES</span>
 </div>
 </body>
 </html>
