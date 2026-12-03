@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thursday 3 December 2026 — The World in One Day</title>
+<style>
+  @font-face { font-family: "Gloock"; src: url("fonts/Gloock-Regular.ttf"); }
+  @font-face { font-family: "Lora"; src: url("fonts/Lora-Regular.ttf"); }
+  @font-face { font-family: "Lora"; src: url("fonts/Lora-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Lora"; src: url("fonts/Lora-Italic.ttf"); font-style: italic; }
+  @font-face { font-family: "ISans"; src: url("fonts/InstrumentSans-Regular.ttf"); }
+  @font-face { font-family: "ISans"; src: url("fonts/InstrumentSans-Bold.ttf"); font-weight: 700; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; background: #f4efe3; }
+  body { font-family: "ISans", sans-serif; color: #1a1a1a; padding: 6px 10px 3px; }
+  .rule-heavy { border-top: 3px solid #1a1a1a; }
+  .rule-thin { border-top: 1px solid #1a1a1a; }
+
+  /* Masthead */
+  .mast { text-align: center; padding: 1px 0 3px; }
+  .mast .kicker { font-size: 10px; letter-spacing: 3.2px; font-weight: 700; color: #8a2b23; }
+  .mast h1 { font-family: "Gloock", serif; font-size: 34px; line-height: 1.02; letter-spacing: .5px; }
+  .mast .dateline { font-family: "Lora", serif; font-size: 13px; margin-top: 1px; }
+  .mast .dateline b { color: #8a2b23; }
+  .timeline { display: flex; justify-content: space-between; font-size: 8.4px; padding: 1px 2px 2px; border-top: 1px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; margin-top: 3px; }
+  .timeline span b { color: #8a2b23; }
+
+  /* Stat strip */
+  .stats { display: flex; gap: 6px; margin-top: 5px; }
+  .stat { flex: 1; background: #1d2f4e; color: #f4efe3; padding: 3px 6px 4px; text-align: center; }
+  .stat .n { font-family: "Gloock", serif; font-size: 16px; line-height: 1.05; }
+  .stat .l { font-size: 7.6px; line-height: 1.22; letter-spacing: .4px; }
+
+  /* Heroes */
+  .heroes { display: flex; gap: 7px; margin-top: 5px; }
+  .hero { border: 1.5px solid #1a1a1a; background: #fdfaf2; padding: 4px 7px 4px; }
+  .hero .tag { font-size: 8.3px; font-weight: 700; letter-spacing: 1.6px; color: #fff; display: inline-block; padding: 2px 6px; }
+  .hero h2 { font-family: "Lora", serif; font-weight: 700; line-height: 1.1; margin-top: 3px; }
+  .hero p { font-size: 9.5px; line-height: 1.24; margin-top: 2px; }
+  .hero .src { font-size: 7.8px; color: #555; margin-top: 2px; font-style: italic; }
+  .hero .art { margin-top: 3px; }
+  .h1 { flex: 1.55; } .h2 { flex: 1; }
+  .h1 h2 { font-size: 19px; } .h2 h2 { font-size: 16.5px; }
+  .heroes2 { display: flex; gap: 7px; margin-top: 5px; }
+  .h3 { flex: 1.25; } .h4 { flex: 1; }
+  .h3 h2, .h4 h2 { font-size: 15px; }
+  .t-red { background: #a02c22; } .t-purple { background: #5b3a7a; }
+  .t-teal { background: #17635d; } .t-navy { background: #1d2f4e; }
+
+  /* Cards */
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin-top: 4px; }
+  .card { border: 1px solid #1a1a1a; background: #fdfaf2; padding: 2px 6px 2px; }
+  .card .chead { display: flex; align-items: center; gap: 5px; }
+  .card .num { font-family: "Gloock", serif; font-size: 14px; color: #a02c22; }
+  .card .ctag { font-size: 7.2px; font-weight: 700; letter-spacing: 1.1px; color: #1d2f4e; }
+  .card h3 { font-family: "Lora", serif; font-weight: 700; font-size: 10.6px; line-height: 1.12; margin-top: 1px; }
+  .card p { font-size: 8.1px; line-height: 1.2; margin-top: 1px; }
+  .card .src { font-size: 7.1px; color: #555; font-style: italic; margin-top: 1px; }
+
+  /* Map + briefs */
+  .lower { display: flex; gap: 7px; margin-top: 5px; }
+  .mapbox { width: 308px; border: 1px solid #1a1a1a; background: #e9eef2; padding: 4px 6px 3px; }
+  .mapbox .mtitle { font-size: 8.2px; font-weight: 700; letter-spacing: 1.3px; color: #1d2f4e; }
+  .mapbox .mcap { font-size: 7.2px; line-height: 1.28; color: #333; margin-top: 1px; }
+  .briefs { flex: 1; }
+  .briefs .btitle { font-size: 8.8px; font-weight: 700; letter-spacing: 1.6px; color: #a02c22; border-bottom: 1.5px solid #1a1a1a; padding-bottom: 2px; }
+  .bcols { display: flex; gap: 7px; margin-top: 2px; }
+  .bcol { flex: 1; }
+  .brief { font-size: 7.5px; line-height: 1.14; padding: 1.1px 0; border-bottom: 1px dotted #b9b0a0; }
+  .brief b { color: #1d2f4e; }
+  .brief .day { font-weight: 700; color: #a02c22; font-size: 7.3px; letter-spacing: .5px; }
+
+  /* Date check + footer */
+  .datecheck { margin-top: 4px; background: #1a1a1a; color: #f4efe3; padding: 3px 8px 4px; }
+  .datecheck .dct { font-size: 9.2px; font-weight: 700; letter-spacing: 1.8px; color: #e8b34b; }
+  .datecheck p { font-size: 8.2px; line-height: 1.24; margin-top: 1px; }
+  .footer { display: flex; justify-content: space-between; font-size: 8px; padding-top: 2px; }
+  .footer .l { font-family: "Lora", serif; font-style: italic; }
+</style>
+</head>
+<body>
+
+<div class="rule-heavy"></div>
+<div class="mast">
+  <div class="kicker">THE WORLD IN ONE DAY · FRONT PAGE · ALL TIMES UTC</div>
+  <h1>Thursday 3 December 2026</h1>
+  <div class="dateline"><b>48 sourced stories · 7 regions · with a date check</b> — Kyiv counts its dead, Kim heads home, Gaza's storm deepens</div>
+  <div class="timeline">
+    <span><b>00:40</b> Kyiv toll updated</span>
+    <span><b>02:00</b> Delhi debate ends</span>
+    <span><b>05:30</b> Kim homeward (Seoul)</span>
+    <span><b>11:00</b> Rajya Sabha votes</span>
+    <span><b>13:00 CT</b> Fort Hood execution set</span>
+    <span><b>20:00</b> Tottenham v Fulham</span>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="n">14</div><div class="l">DEAD IN KYIV + KHARKIV<br>THU TOLL UPDATE</div></div>
+  <div class="stat"><div class="n">20,000</div><div class="l">GAZA TENTS FLOODED<br>STORM DAY TWO</div></div>
+  <div class="stat"><div class="n">363-166</div><div class="l">LOK SABHA WOMEN'S<br>QUOTA VOTE (TUE)</div></div>
+  <div class="stat"><div class="n">81-25</div><div class="l">PNG REJECTS<br>BOUGAINVILLE (WED)</div></div>
+  <div class="stat"><div class="n">2.8bn</div><div class="l">GAIA OBJECTS NOW<br>OPEN TO SCIENCE</div></div>
+  <div class="stat"><div class="n">~$95</div><div class="l">BRENT CRUDE WED<br>HORMUZ FEARS</div></div>
+</div>
+
+<div class="heroes">
+  <div class="hero h1">
+    <span class="tag t-red">EUROPE · WAR · REPORTED THU</span>
+    <h2>Kyiv counts its dead as NATO weighs shooting down Russian missiles</h2>
+    <p>Ukraine put the toll from Wednesday's all-day Shahed drone attacks at 14 dead in Kyiv and Kharkiv in an update early Thursday. Kyiv alone lost nine people, with 59 injured; debris damaged the German Embassy near the National Opera, and a hospital, kindergarten and university were hit. In Kharkiv, a strike on the central bus station at rush hour killed six. NATO ministers heard Marco Rubio warn the war risks "metastasising" beyond Ukraine, while Kyiv pressed for interceptors it says still await US approval. Germany added €33m and sends Eurofighters to Estonia; France and Britain co-chair a Paris shadow-fleet meeting Friday.</p>
+    <div class="art">
+      <svg width="100%" height="12" viewBox="0 0 560 52" preserveAspectRatio="none">
+        <rect x="0" y="34" width="560" height="18" fill="#1d2f4e"/>
+        <rect x="30" y="14" width="26" height="26" fill="#33415e"/><rect x="70" y="8" width="20" height="32" fill="#33415e"/>
+        <rect x="105" y="18" width="30" height="22" fill="#33415e"/><rect x="150" y="12" width="22" height="28" fill="#33415e"/>
+        <rect x="300" y="16" width="28" height="24" fill="#33415e"/><rect x="345" y="10" width="20" height="30" fill="#33415e"/>
+        <rect x="380" y="20" width="32" height="20" fill="#33415e"/><rect x="480" y="14" width="24" height="26" fill="#33415e"/>
+        <path d="M210 40 L225 16 L240 40 Z" fill="#c9a227"/><rect x="222" y="40" width="6" height="6" fill="#c9a227"/>
+        <g fill="#e8b34b"><circle cx="80" cy="18" r="2"/><circle cx="160" cy="22" r="2"/><circle cx="355" cy="20" r="2"/><circle cx="492" cy="24" r="2"/><circle cx="115" cy="28" r="2"/></g>
+        <g stroke="#a02c22" stroke-width="2"><line x1="430" y1="6" x2="470" y2="30"/><line x1="470" y1="6" x2="430" y2="30"/></g>
+        <circle cx="450" cy="18" r="5" fill="#a02c22"/>
+        <path d="M255 6 q6 8 0 14 q-6 -6 0 -14" fill="#a02c22"/><path d="M275 4 q6 8 0 14 q-6 -6 0 -14" fill="#a02c22"/>
+      </svg>
+    </div>
+    <div class="src">Ukrainian officials Thu 00:40; Reuters/AP Wed; NATO.int — German Embassy damaged, British residence hit Tue</div>
+  </div>
+  <div class="hero h2">
+    <span class="tag t-purple">ASIA · DIPLOMACY · REPORTED THU</span>
+    <h2>Kim heads home Thursday after first state visit since 1982</h2>
+    <p>Kim Jong Un left Tianjin by armoured train on Wednesday to return to Pyongyang, closing the first state visit to China by a North Korean leader since his grandfather in 1982. In Beijing he received a 21-gun salute, held two hours of talks with Xi Jinping and took tea at Zhongnanhai, where Xi cited a "new and important consensus". Seoul says the trip coordinated a message to Washington ahead of an expected Xi–Trump G20 meeting in Florida.</p>
+    <div class="art">
+      <svg width="100%" height="12" viewBox="0 0 340 52" preserveAspectRatio="none">
+        <rect x="0" y="38" width="340" height="14" fill="#5b3a7a"/>
+        <rect x="60" y="22" width="180" height="16" rx="4" fill="#2b2b2b"/>
+        <rect x="70" y="26" width="14" height="6" fill="#e8b34b"/><rect x="92" y="26" width="14" height="6" fill="#e8b34b"/><rect x="114" y="26" width="14" height="6" fill="#e8b34b"/><rect x="136" y="26" width="14" height="6" fill="#e8b34b"/><rect x="158" y="26" width="14" height="6" fill="#e8b34b"/><rect x="180" y="26" width="14" height="6" fill="#e8b34b"/>
+        <rect x="240" y="18" width="34" height="20" rx="3" fill="#2b2b2b"/><rect x="262" y="22" width="9" height="7" fill="#e8b34b"/>
+        <circle cx="90" cy="41" r="5" fill="#1a1a1a"/><circle cx="150" cy="41" r="5" fill="#1a1a1a"/><circle cx="210" cy="41" r="5" fill="#1a1a1a"/><circle cx="258" cy="41" r="5" fill="#1a1a1a"/>
+        <line x1="30" y1="6" x2="30" y2="38" stroke="#1a1a1a" stroke-width="2"/><rect x="30" y="6" width="26" height="15" fill="#c8102e"/><circle cx="41" cy="13" r="4" fill="#fff"/><path d="M41 10 l1 2 2 0 -1.5 1.2 .6 2 -1.9-1.2 -1.9 1.2 .6-2 -1.5-1.2 2 0 Z" fill="#c8102e"/>
+        <line x1="310" y1="6" x2="310" y2="38" stroke="#1a1a1a" stroke-width="2"/><rect x="284" y="6" width="26" height="15" fill="#de2910"/><path d="M290 9 l1 2 2 0 -1.5 1.2 .6 2 -1.9-1.2 -1.9 1.2 .6-2 -1.5-1.2 2 0 Z" fill="#ffde00"/>
+      </svg>
+    </div>
+    <div class="src">Reuters Seoul Thu (KCNA/Yonhap); AP Wed — 7th China visit since 2011</div>
+  </div>
+</div>
+
+<div class="heroes2">
+  <div class="hero h3">
+    <span class="tag t-teal">MIDDLE EAST · HUMANITARIAN · REPORTED THU</span>
+    <h2>Gaza's storm enters its second day: hospitals flooded, meningitis fear grows</h2>
+    <p>Rain forecast to last up to eight days kept falling Thursday on a territory where 1.36 million people live in tents. More than 20,000 tents flooded on Wednesday; Nasser Hospital halted emergency and radiology services, over 2,000 damaged buildings risk collapse, and medics declared an emergency as floodwater mixed with sewage. Meningitis cases have passed 530 since mid-October.</p>
+    <div class="art">
+      <svg width="100%" height="10" viewBox="0 0 440 44" preserveAspectRatio="none">
+        <rect x="0" y="30" width="440" height="14" fill="#17635d"/>
+        <path d="M40 30 L70 10 L100 30 Z" fill="#d8cfb8" stroke="#1a1a1a"/><path d="M120 30 L150 12 L180 30 Z" fill="#cbbf9f" stroke="#1a1a1a"/><path d="M200 30 L230 10 L260 30 Z" fill="#d8cfb8" stroke="#1a1a1a"/><path d="M300 30 L330 12 L360 30 Z" fill="#cbbf9f" stroke="#1a1a1a"/>
+        <g stroke="#3a6ea5" stroke-width="2"><line x1="60" y1="2" x2="54" y2="12"/><line x1="140" y1="2" x2="134" y2="12"/><line x1="220" y1="2" x2="214" y2="12"/><line x1="320" y1="2" x2="314" y2="12"/><line x1="390" y1="2" x2="384" y2="12"/></g>
+        <path d="M0 34 q30 -5 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t80 0" stroke="#7fb3d5" stroke-width="2.5" fill="none"/>
+      </svg>
+    </div>
+    <div class="src">Reuters Wed; Save the Children Wed; Al Jazeera — flooding first reported Wed, storm continues Thu</div>
+  </div>
+  <div class="hero h4">
+    <span class="tag t-navy">AMERICAS · JUSTICE · REPORTED THU</span>
+    <h2>First US military execution since 1961 set for Thursday</h2>
+    <p>Former Army Maj. Nidal Hasan, who killed 13 people at Fort Hood in 2009, is scheduled to die by firing squad at 13:00 CT Thursday on the same Texas base. A federal judge stayed the execution Monday over claims of unlawful command influence; the 10th Circuit lifted that stay Wednesday. Whether the Army can still proceed Thursday was unclear.</p>
+    <div class="art">
+      <svg width="100%" height="10" viewBox="0 0 360 44" preserveAspectRatio="none">
+        <rect x="140" y="4" width="80" height="7" fill="#1d2f4e"/><rect x="175" y="11" width="10" height="22" fill="#1d2f4e"/>
+        <path d="M180 11 L105 24 M180 11 L255 24" stroke="#1d2f4e" stroke-width="3"/>
+        <path d="M78 24 h54 l-8 13 h-38 Z" fill="#c9a227"/><path d="M228 24 h54 l-8 13 h-38 Z" fill="#c9a227"/>
+        <rect x="152" y="36" width="56" height="6" fill="#1d2f4e"/>
+      </svg>
+    </div>
+    <div class="src">AP Denver Wed; Military.com Wed — first firing-squad execution since WWII if it proceeds</div>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card"><div class="chead"><span class="num">1</span><span class="ctag">ASIA · POLITICS · THU VOTE</span></div>
+    <h3>India's upper house votes Thursday on one-third seats for women</h3>
+    <p>Rajya Sabha resumes at 11:00 after a debate past 02:00. The package reserves 33% of seats for women and grows the Lok Sabha 550→850. It needs 163 of 244 if all vote; support is estimated near 167.</p>
+    <div class="src">REPORTED · Informist, PRS — Lok Sabha passed Tue 363–166</div></div>
+  <div class="card"><div class="chead"><span class="num">2</span><span class="ctag">OCEANIA · POLITICS · THU</span></div>
+    <h3>Bougainville vows to fight on after PNG says no, 81–25</h3>
+    <p>President Toroama pledged Thursday to keep pursuing independence after parliament rejected the 97.7% referendum result. PM Marape offers a 15-year self-government path.</p>
+    <div class="src">REPORTED · PINA Thu; Reuters Wed — needed 89 votes, got 25</div></div>
+  <div class="card"><div class="chead"><span class="num">3</span><span class="ctag">EUROPE · SECURITY · THU</span></div>
+    <h3>Baltic states draw red lines as allies split on missile interception</h3>
+    <p>Estonia closed its Russia road crossings for at least six months; Latvia tightened checks. Poland and Kyiv's missile-interception plan won Baltic support but no NATO consensus.</p>
+    <div class="src">REPORTED · NATO coverage Wed — Rutte: "Russia has to play ball"</div></div>
+  <div class="card"><div class="chead"><span class="num">4</span><span class="ctag">MIDDLE EAST · HEALTH · THU</span></div>
+    <h3>Meningitis surge meets Gaza's floodwater</h3>
+    <p>Over 530 cases since mid-October — 8 to 10 times the pre-war rate — with 15 deaths this year. Floodwater mixing with sewage raises the risk as vaccines run short.</p>
+    <div class="src">REPORTED · Reuters, WHO — 71% of cases are infants under one</div></div>
+  <div class="card"><div class="chead"><span class="num">5</span><span class="ctag">AMERICAS · CLIMATE · THU</span></div>
+    <h3>California counts record rain as flood threat shifts to the Southwest</h3>
+    <p>Thousand Oaks took 10.37 inches; Lancaster and Long Beach logged their wettest days on record Tuesday. A 72-year-old man is presumed dead in a Ventura debris flow.</p>
+    <div class="src">REPORTED · AP, NWS — El Niño storm; 388 LAX delays Tue</div></div>
+  <div class="card"><div class="chead"><span class="num">6</span><span class="ctag">WORLD · MARKETS · THU</span></div>
+    <h3>Asia mixed Thursday; Fed hike priced in, yen near 160</h3>
+    <p>Wednesday closes: Nikkei +0.46%, KOSPI +1.22%, Hang Seng −0.60%. Nvidia fell over 3% on congressional scrutiny. A Dec 9 Fed hike is priced as near-certain; US jobs data lands Friday.</p>
+    <div class="src">REPORTED · AP, Reuters — Brent ~$95 Wed on Hormuz attacks</div></div>
+  <div class="card"><div class="chead"><span class="num">7</span><span class="ctag">EUROPE · SCIENCE · THU</span></div>
+    <h3>Astronomers dig into Gaia's 2.8-billion-object map</h3>
+    <p>Data Release 4 opened Wednesday with 1.5 trillion observations: 23 new dormant black holes — heaviest 37 suns, closest 650 light-years — and 9,600 exoplanet candidates.</p>
+    <div class="src">REPORTED · ESA, Nature — first full mining day Thu</div></div>
+  <div class="card"><div class="chead"><span class="num">8</span><span class="ctag">AFRICA · MIGRATION · THU</span></div>
+    <h3>Mauritania boat toll still unverified: 224 claimed, 100+ feared</h3>
+    <p>The boat capsized Monday off Nouadhibou. A Bargny official counts 395 aboard and 224 dead; the IOM says over 100 are feared dead, numbers still unverified. No manifest exists.</p>
+    <div class="src">CLAIM + REPORTED · IOM/UN News Wed; BBC — counts conflict</div></div>
+  <div class="card"><div class="chead"><span class="num">9</span><span class="ctag">MIDDLE EAST · DIPLOMACY · THU</span></div>
+    <h3>Saudi–Qatar defence pact lands as Trump rules out an Iran deal</h3>
+    <p>Riyadh and Doha signed a defence pact this week, terms unpublished. Trump said Tuesday the US is "not looking for an agreement with Iran in any way"; Tehran's Hormuz offer stays on the table.</p>
+    <div class="src">REPORTED · Al Jazeera, Reuters — Hormuz flows 21.6→4.9 mb/d</div></div>
+  <div class="card"><div class="chead"><span class="num">10</span><span class="ctag">OCEANIA · ENVIRONMENT · THU</span></div>
+    <h3>Pacific tuna limit set at 56,096 tonnes; shares unresolved</h3>
+    <p>The Western and Central Pacific Fisheries Commission set the albacore limit Thursday; dividing it among nations remains open. The US proposes voluntary transfers.</p>
+    <div class="src">REPORTED · PINA Thu — transhipment controls also debated</div></div>
+  <div class="card"><div class="chead"><span class="num">11</span><span class="ctag">WORLD · SPORT · THU</span></div>
+    <h3>Tottenham host Fulham Thursday; Asia's cup ties span six cities</h3>
+    <p>Premier League Matchday 13 closes Thursday night. AFC Champions League Two plays in Adelaide, Singapore, Machida, Shanghai, Hong Kong and Phnom Penh; the Sheffield Shield opens too.</p>
+    <div class="src">REPORTED · fixtures Thu — Wed: Newcastle 2–1 Man Utd</div></div>
+  <div class="card"><div class="chead"><span class="num">12</span><span class="ctag">AFRICA · ECONOMY · THU</span></div>
+    <h3>Congo cobalt ban, day four: artisanal miners fear hardship</h3>
+    <p>DR Congo's export suspension — in force since Monday — voids the unused 96,600-tonne quota after prices fell from $56,300 to $33,525 a tonne. Miners say selling ore just got harder.</p>
+    <div class="src">REPORTED · Reuters Wed, AP — DRC supplies ~70% of cobalt</div></div>
+</div>
+
+<div class="lower">
+  <div class="mapbox">
+    <div class="mtitle">WHERE THURSDAY HAPPENED · 1–12 = CARDS ABOVE</div>
+    <svg width="296" height="96" viewBox="0 0 360 128">
+      <rect x="0" y="0" width="360" height="128" fill="#dbe5ee"/>
+      <path d="M18 34 L52 22 L88 20 L104 32 L96 48 L78 56 L66 72 L54 66 L44 80 L34 66 L22 52 Z" fill="#b9c9a8" stroke="#7a8b6f"/>
+      <path d="M74 78 L92 74 L100 90 L92 112 L80 118 L72 96 Z" fill="#b9c9a8" stroke="#7a8b6f"/>
+      <path d="M150 26 L186 20 L196 34 L182 46 L162 46 L150 38 Z" fill="#b9c9a8" stroke="#7a8b6f"/>
+      <path d="M158 52 L186 50 L196 66 L188 92 L172 104 L160 84 L154 64 Z" fill="#b9c9a8" stroke="#7a8b6f"/>
+      <path d="M198 22 L268 16 L312 26 L306 44 L282 52 L258 48 L244 58 L226 48 L204 40 Z" fill="#b9c9a8" stroke="#7a8b6f"/>
+      <path d="M236 58 L252 56 L256 68 L246 76 L238 68 Z" fill="#b9c9a8" stroke="#7a8b6f"/>
+      <path d="M292 84 L322 80 L332 94 L318 106 L296 102 Z" fill="#b9c9a8" stroke="#7a8b6f"/>
+      <g font-family="ISans, sans-serif" font-size="8" font-weight="700" text-anchor="middle">
+        <circle cx="252" cy="62" r="7" fill="#a02c22"/><text x="252" y="65" fill="#fff">1</text>
+        <circle cx="330" cy="100" r="7" fill="#a02c22"/><text x="330" y="103" fill="#fff">2</text>
+        <circle cx="176" cy="30" r="7" fill="#a02c22"/><text x="176" y="33" fill="#fff">3</text>
+        <circle cx="216" cy="44" r="7" fill="#a02c22"/><text x="216" y="47" fill="#fff">4</text>
+        <circle cx="34" cy="48" r="7" fill="#a02c22"/><text x="34" y="51" fill="#fff">5</text>
+        <circle cx="298" cy="38" r="7" fill="#a02c22"/><text x="298" y="41" fill="#fff">6</text>
+        <circle cx="164" cy="36" r="7" fill="#a02c22"/><text x="164" y="39" fill="#fff">7</text>
+        <circle cx="152" cy="66" r="7" fill="#a02c22"/><text x="152" y="69" fill="#fff">8</text>
+        <circle cx="228" cy="52" r="7" fill="#a02c22"/><text x="228" y="55" fill="#fff">9</text>
+        <circle cx="338" cy="88" r="7" fill="#a02c22"/><text x="338" y="91" fill="#fff">10</text>
+        <circle cx="158" cy="28" r="7" fill="#a02c22"/><text x="158" y="31" fill="#fff">11</text>
+        <circle cx="176" cy="76" r="7" fill="#a02c22"/><text x="176" y="79" fill="#fff">12</text>
+        <circle cx="190" cy="34" r="7" fill="#1d2f4e"/><text x="190" y="37" fill="#fff">H</text>
+        <circle cx="290" cy="30" r="7" fill="#1d2f4e"/><text x="290" y="33" fill="#fff">H</text>
+        <circle cx="222" cy="40" r="7" fill="#1d2f4e"/><text x="222" y="43" fill="#fff">H</text>
+        <circle cx="58" cy="46" r="7" fill="#1d2f4e"/><text x="58" y="49" fill="#fff">H</text>
+      </g>
+    </svg>
+    <div class="mcap">H = heroes (Kyiv · Beijing · Gaza · Fort Hood). Europe 12 stories, Middle East 10, Asia 7, Africa 6, Americas 5, World 5, Oceania 3.</div>
+  </div>
+  <div class="briefs">
+    <div class="btitle">THE DAY IN BRIEF · EVERY LINE DATED</div>
+    <div class="bcols">
+      <div class="bcol">
+        <div class="brief"><span class="day">THU</span> <b>UN:</b> International Day of Persons with Disabilities observed.</div>
+        <div class="brief"><span class="day">FRI</span> <b>Paris:</b> France + UK co-chair meeting on Russia's shadow fleet.</div>
+        <div class="brief"><span class="day">CLAIM</span> <b>Rutte:</b> 50,000+ Russian soldiers killed or seriously wounded monthly.</div>
+        <div class="brief"><span class="day">THU</span> <b>Sybiha:</b> new peace-talks round in preparation; Europeans may join.</div>
+        <div class="brief"><span class="day">THU</span> <b>Pyongyang:</b> Kim Tok Hun delegation flew Wed to Russia (KCNA).</div>
+        <div class="brief"><span class="day">THU</span> <b>Delhi:</b> quota amendment still needs half of state legislatures.</div>
+        <div class="brief"><span class="day">THU</span> <b>Port Moresby:</b> ratification needed 89 of 118 seats; got 25.</div>
+        <div class="brief"><span class="day">THU</span> <b>Gaza:</b> 2,000+ buildings at collapse risk (Civil Defence).</div>
+      </div>
+      <div class="bcol">
+        <div class="brief"><span class="day">THU</span> <b>Gaza:</b> winter clothing stocks under 1% of need (UN OCHA).</div>
+        <div class="brief"><span class="day">THU</span> <b>California:</b> Death Valley flooded; Barstow wettest in 50+ years.</div>
+        <div class="brief"><span class="day">THU</span> <b>Markets:</b> Sensex fell 1.2% Wed; Taiex −0.7% on MediaTek.</div>
+        <div class="brief"><span class="day">THU</span> <b>Gaia:</b> Large Magellanic Cloud's 3D shape revealed first time.</div>
+        <div class="brief"><span class="day">THU</span> <b>Canaries:</b> 8,200+ arrivals in first 12 days of November (UNHCR).</div>
+        <div class="brief"><span class="day">CLAIM</span> <b>Ghalibaf:</b> "no one exports Gulf oil if Iran cannot."</div>
+        <div class="brief"><span class="day">THU</span> <b>Cobalt:</b> 2027 deficit seen widening 96kt → 127kt (Benchmark).</div>
+        <div class="brief"><span class="day">THU</span> <b>Rugby:</b> HSBC SVNS sevens heads to Cape Town this weekend.</div>
+      </div>
+      <div class="bcol">
+        <div class="brief"><span class="day">WED</span> <b>Premier League:</b> Bournemouth 0–0 Brighton; Hull 1–1 Forest.</div>
+        <div class="brief"><span class="day">THU</span> <b>Cricket:</b> South Africa first-class round opens Thu.</div>
+        <div class="brief"><span class="day">THU</span> <b>Lebanon fallout:</b> Türk urges tying arms to law; Israel rejects UN report.</div>
+        <div class="brief"><span class="day">THU</span> <b>UNIFIL:</b> peacekeeping mandate expires Dec 31 after five decades.</div>
+        <div class="brief"><span class="day">CLAIM</span> <b>Starlink:</b> WaPo says Iran used it vs US forces; SpaceX: "patently false."</div>
+        <div class="brief"><span class="day">THU</span> <b>Spain:</b> PP 132 + Vox 52 = 184 seats; coalition talks; parliament Dec 23.</div>
+        <div class="brief"><span class="day">THU</span> <b>Albania:</b> prosecutors probe police after weekend clashes; 72+ injured.</div>
+        <div class="brief"><span class="day">THU</span> <b>Pope:</b> called church arsons "racist"; IDF detained 8 Wed.</div>
+      </div>
+      <div class="bcol">
+        <div class="brief"><span class="day">THU</span> <b>Nvidia:</b> 200,000-GPU Israel plan faces grid committed to 2035.</div>
+        <div class="brief"><span class="day">THU</span> <b>Gaza fuel:</b> relief society cut 15 mobile clinics on shortages.</div>
+        <div class="brief"><span class="day">THU</span> <b>Kyiv:</b> hospital, kindergarten, university among sites hit Wed.</div>
+        <div class="brief"><span class="day">THU</span> <b>Kim:</b> 7th China visit since 2011; Xi visited Pyongyang in June.</div>
+        <div class="brief"><span class="day">THU</span> <b>Hasan:</b> first US firing-squad execution since WWII if it proceeds.</div>
+        <div class="brief"><span class="day">FRI</span> <b>Washington:</b> US jobs report Friday; Fed decision Dec 9.</div>
+        <div class="brief"><span class="day">THU</span> <b>Estonia:</b> Russia crossings shut six months; Latvia tightens checks.</div>
+        <div class="brief"><span class="day">THU</span> <b>India:</b> Modi urged unanimous passage of the quota package.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="datecheck">
+  <div class="dct">DATE CHECK — BIG STORIES THAT ARE NOT THURSDAY'S, EXCLUDED ABOVE</div>
+  <p>Warren Buffett died <b>Tue 1 Dec</b> at 96 (Berkshire) · Mexico M6.8 quake <b>Mon 30 Nov</b> · Alaska M7.4 <b>Sun 29 Nov</b> · Mauritania boat capsized <b>Mon 1 Dec</b> (toll verified Thu — card 8) · Lok Sabha quota vote <b>Tue</b> (Rajya Sabha Thu is today's) · Kim arrived Beijing <b>Tue</b> (homecoming Thu is today's) · Kyiv's 40-missile salvo <b>Tue</b> (Wed drones + Thu toll are today's) · UN Lebanon report <b>Tue</b> · Gaia release <b>Wed 12:00 CET</b> · PNG vote + NATO meeting <b>Wed</b> (Thu reactions are today's) · Thaksin acquittal <b>Wed</b> · Spain election + Swiss arms vote <b>Sun 29 Nov</b> · Sarkozy ruling <b>Mon</b> · Myanmar bus crash <b>Sun</b> · MSF clinic strike <b>Fri 27 Nov</b> · Falklands ruling <b>Sat 28 Nov</b> · "Slopaganda" <b>Tue</b>.</p>
+</div>
+
+<div class="footer">
+  <span class="l">Edited Thursday 3 December 2026 from wire and official reports named on this page. Claims are labelled; nothing undated is presented as Thursday news.</span>
+  <span><b>48 stories · 7 regions</b></span>
+</div>
+
+</body>
+</html>
